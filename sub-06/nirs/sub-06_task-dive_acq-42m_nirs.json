@@ -1,0 +1,9 @@
+{
+  "TaskName": "dive",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 6,
+  "NIRSSourceOptodeCount": 3,
+  "NIRSDetectorOptodeCount": 1,
+  "RecordingDuration": 197.0,
+  "RecordingType": "continuous"
+}
