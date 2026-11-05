@@ -78,6 +78,13 @@ def _int(g, name, default=0):
     return int(np.asarray(a).ravel()[0])
 
 
+def _float(g, name, default=0.0):
+    a = _arr(g, name)
+    if a is None or a.size == 0:
+        return default
+    return float(np.asarray(a).ravel()[0])
+
+
 def nirs_blocks(f) -> list[str]:
     return sorted([k for k in f.keys() if re.fullmatch(r'nirs\d*', k)], key=lambda k: int(k[4:] or 0))
 
@@ -121,13 +128,14 @@ def read_snirf(path, block: str | None = None, data: str | None = None) -> Recor
                                      int(ml['dataType'][i]),
                                      _s(ml['dataTypeLabel'][i]) if 'dataTypeLabel' in ml else '',
                                      data_unit(_s(ml['dataUnit'][i])) if 'dataUnit' in ml else '',
-                                     int(ml['dataTypeIndex'][i]) if 'dataTypeIndex' in ml else 0))
+                                     int(ml['dataTypeIndex'][i]) if 'dataTypeIndex' in ml else 0,
+                                     float(ml['wavelengthActual'][i]) if 'wavelengthActual' in ml else 0.0))
         else:
             for m in ml:
                 chans.append(Channel(_int(m, 'sourceIndex'), _int(m, 'detectorIndex'), _int(m, 'wavelengthIndex'),
                                      _int(m, 'dataType', 1), _s(m['dataTypeLabel']) if 'dataTypeLabel' in m else '',
                                      data_unit(_s(m['dataUnit'])) if 'dataUnit' in m else '',
-                                     _int(m, 'dataTypeIndex', 0)))
+                                     _int(m, 'dataTypeIndex', 0), _float(m, 'wavelengthActual', 0.0)))
         if len(t) == 2 and x.shape[0] != 2:          # SNIRF allows [start, step]
             t = t[0] + t[1] * np.arange(x.shape[0])
         pr = g['probe']
@@ -229,6 +237,9 @@ def write_snirf(rec: Recording, path, subject_id: str, date: str = 'unknown', ti
                     _wstr(m, 'dataTypeLabel', c.data_type_label)
                 if c.data_unit:
                     _wstr(m, 'dataUnit', c.data_unit)
+                if c.wavelength_actual:
+                    # SNIRF 1.1 optional measurementList/wavelengthActual (nm): measured wavelength of this channel
+                    m.create_dataset('wavelengthActual', data=np.float64(c.wavelength_actual))
         for i, s in enumerate(rec.stims, 1):
             sg = g.create_group(f'stim{i}')
             _wstr(sg, 'name', s.name)

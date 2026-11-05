@@ -73,7 +73,7 @@ Acquisition facts that the recording files do not state, with where each value c
 - each optode's measured wavelengths as stated by the release (761/842, 759/841, 758/841 nm) are kept as channels.tsv wavelength_actual and SNIRF wavelengthActual; the nominal pair 760/850 nm comes from the PortaLite Mini specification (device-spec, flagged); source-detector distances 30/35/40 mm stated by the paper, no optode coordinates.
 - the Subject <k>_BGA.xlsx blood-gas tables are not converted.
 
-## Source data, code and quality checks (version 1.0.2)
+## Source data, code and quality checks (version 1.0.5)
 
 - sourcedata/figshare_23816817/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.

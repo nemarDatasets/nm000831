@@ -85,7 +85,13 @@ def channels_rows(rec: Recording):
         allnan = bool(rec.data.shape[0]) and bool(np.all(np.isnan(rec.data[:, i])))
         rows.append([names[i], bt, f'S{c.source}', f'D{c.detector}',
                      _fmt(wl) if wl else 'n/a', unit, 'bad' if allnan else 'good'])
-    return ['name', 'type', 'source', 'detector', 'wavelength_nominal', 'units', 'status'], rows
+    head = ['name', 'type', 'source', 'detector', 'wavelength_nominal', 'units', 'status']
+    if any(getattr(c, 'wavelength_actual', 0) for c in rec.channels):
+        # BIDS optional column wavelength_actual (measured nm, stated by the source); n/a where not stated
+        head.append('wavelength_actual')
+        for r_, c in zip(rows, rec.channels):
+            r_.append(_fmt(c.wavelength_actual) if c.wavelength_actual else 'n/a')
+    return head, rows
 
 
 def merge_source_channels(head, rows, src):

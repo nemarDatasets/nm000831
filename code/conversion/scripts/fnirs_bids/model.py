@@ -30,6 +30,7 @@ class Channel:
     data_type_label: str = ''
     data_unit: str = ''    # SNIRF measurementList/dataUnit, '' when not stated
     data_type_index: int = 0   # SNIRF dataTypeIndex (TD moments: index into probe/momentOrders)
+    wavelength_actual: float = 0.0   # SNIRF measurementList wavelengthActual (nm) / channels.tsv wavelength_actual; 0 = not stated
 
     def bids_type(self) -> str:
         if self.data_type == CW_AMPLITUDE:

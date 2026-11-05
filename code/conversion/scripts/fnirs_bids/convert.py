@@ -27,13 +27,17 @@ import numpy as np
 from . import bids_writer as bw
 from .model import PROCESSED
 from . import dataset_text
+from . import facts as facts_mod
 from .readers import read_homer_nirs, read_nirx
 from .readers_table import read_table, source_row_count
 from .readers_extra import read_arrays, read_group, read_mne_fif
 from .readers_epochs import epoch_keys, read_epoch
 from .readers_vendor import HITACHI_RX, read_hitachi_csv, read_homer_mat, read_nirskit_mat, read_shimadzu_txt
+from .readers_artinis import read_artinis_oxy
+from .readers_shimadzu_omm import read_shimadzu_omm
 
-VENDOR = {'shimadzu_txt': read_shimadzu_txt, 'nirskit_mat': read_nirskit_mat, 'homer_mat': read_homer_mat}
+VENDOR = {'shimadzu_txt': read_shimadzu_txt, 'nirskit_mat': read_nirskit_mat, 'homer_mat': read_homer_mat,
+          'artinis_oxy': read_artinis_oxy, 'shimadzu_omm': read_shimadzu_omm}
 from .snirf_io import (apply_type_override, read_snirf, read_snirf_all_blocks, sanitized_copy, source_event_rows,
                        write_snirf)
 from .stage import Stager
@@ -44,7 +48,7 @@ CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
 CENSUS_WHY = {'shimadzu_txt': r'Time\(sec\)', 'hitachi_csv': r'Sampling Period', 'nirskit_mat': r'(?i)nirs_?data\.',
-              'homer_mat': r'Homer'}
+              'homer_mat': r'Homer', 'shimadzu_omm': r'(?i)omm recording file'}
 BIDS_ENT = re.compile(r'(?<![A-Za-z0-9])(sub|ses|task|run|acq)-([A-Za-z0-9]+)')
 SAFE_LABEL = re.compile(r'^(?:\d{1,5}|[A-Za-z]{1,3}\d{1,4}[A-Za-z]?|[A-Za-z]\d{1,4}[A-Za-z]\d{1,3})$')
 
@@ -87,7 +91,10 @@ def load_measure(cid):
 def select_recordings(meas, cfg):
     if cfg.get('table') or cfg.get('reader'):
         # signal tables / vendor exports: the census lists them as generic:<ext>; the config's include_regex picks the signal files
-        recs = [dict(r, format='table') for r in meas['recordings'] if str(r.get('format', '')).startswith('generic')]
+        if cfg.get('reader') == 'artinis_oxy':   # the census parsed the oxy headers (format 'artinis')
+            recs = [dict(r, format='table') for r in meas['recordings'] if r.get('format') == 'artinis']
+        else:
+            recs = [dict(r, format='table') for r in meas['recordings'] if str(r.get('format', '')).startswith('generic')]
         why = cfg.get('census_why_regex') or CENSUS_WHY.get(cfg.get('reader'))
         if why:   # keep only files the census measured as this vendor's signal table
             recs = [r for r in recs if re.search(why, f"{r.get('why') or ''} {r.get('fs_src') or ''}")]
@@ -333,10 +340,10 @@ def compare(src, out):
     r['fs_src'], r['fs_out'] = src.sampling_frequency(), out.sampling_frequency()
     r['fs_ok'] = r['time_equal']
     # dataTypeLabel too: HbO/HbR/HbT share wavelength 0 and dataType 99999 (a label swap or wrong selection must fail)
-    r['channels_equal'] = [(c.source, c.detector, c.wavelength, c.data_type, (c.data_type_label or '').strip().lower())
-                           for c in src.channels] == \
-                          [(c.source, c.detector, c.wavelength, c.data_type, (c.data_type_label or '').strip().lower())
-                           for c in out.channels]
+    r['channels_equal'] = [(c.source, c.detector, c.wavelength, c.data_type, (c.data_type_label or '').strip().lower(),
+                            float(c.wavelength_actual or 0)) for c in src.channels] == \
+                          [(c.source, c.detector, c.wavelength, c.data_type, (c.data_type_label or '').strip().lower(),
+                            float(c.wavelength_actual or 0)) for c in out.channels]
     r['events_src'] = int(sum(np.asarray(s.data).shape[0] for s in src.stims if np.asarray(s.data).size))
     r['events_out'] = int(sum(np.asarray(s.data).shape[0] for s in out.stims if np.asarray(s.data).size))
     r['ok'] = bool(r['n_times_ok'] and r['n_ch_ok'] and r['time_equal'] and r['data_close'] and r['channels_equal']
@@ -865,6 +872,7 @@ def prepare(src, cfg, vpath):
         src = exclude_hbt(src, cfg.get('exclude_hbt_evidence', ''))
     if cfg.get('hbt_separate_block'):
         src = hbt_separate_block(src, cfg.get('hbt_separate_block_evidence', ''))
+    src = facts_mod.apply_recording(src, cfg)   # facts.hb_unit (lane facts): SNIRF dataUnit or path-length note
     return fix_length_unit(src, cfg)
 
 
@@ -994,6 +1002,8 @@ def main(argv=None):
     plan = load_plan(a.id)
     row = load_row(plan['cid'])
     cfg = json.load(open(a.config)) if a.config and os.path.exists(a.config) else {}
+    facts_mod.merge_file(cfg, a.id)
+    facts_mod.apply_config(cfg)   # facts block (lane facts): wavelengths with provenance; validates every fact
     if not cfg.get('wavelengths'):
         # device wavelengths stated by the source metadata or the paper (census fields): hemoglobin-only exports
         # carry none, and MNE's SNIRF reader refuses files without probe wavelengths
@@ -1074,7 +1084,8 @@ def main(argv=None):
     here = os.path.dirname(os.path.abspath(__file__))
     tmpl = re.findall(r'[A-Za-z]{3,}', ''.join(open(os.path.join(here, f), encoding='utf-8').read()
                                               for f in ('dataset_text.py', 'bids_writer.py', 'readers.py',
-                                                        'readers_vendor.py', 'readers_table.py')))
+                                                        'readers_vendor.py', 'readers_table.py', 'readers_artinis.py',
+                                                        'readers_shimadzu_omm.py')))
     ctx += tmpl + [str(k) for k in (meas.get('exts') or {})]     # our own template words and file extensions
     ctx += [str(cfg.get('task') or '')] + re.findall(r'[A-Za-z]{3,}', str(cfg.get('task_regex') or ''))
     lab = Labeler(ctx)
@@ -1220,6 +1231,8 @@ def main(argv=None):
                     if cfg.get('exclude_hbt') or cfg.get('hbt_separate_block'):
                         raise ValueError('exclude_hbt / hbt_separate_block are not implemented for SNIRF sources '
                                          '(sanitized copy)')
+                    if (cfg.get('facts') or {}).get('hb_unit'):
+                        raise ValueError('facts.hb_unit is not implemented for SNIRF sources (sanitized copy)')
                     rr['edits'] = sanitized_copy(lp, out_snirf, p['sub'], cfg.get('length_unit'),
                                                  force_unit=cfg.get('length_unit_override'),
                                                  data_type_override=cfg.get('data_type_override'))
@@ -1239,7 +1252,7 @@ def main(argv=None):
                     elif rd == 'epochs':
                         src = read_epoch(lp, cfg['epochs'], r['part'])
                     else:
-                        src = VENDOR[rd](lp) if rd != 'table' else read_table(lp, cfg['table'])
+                        src = VENDOR[rd](lp, **(cfg.get('reader_kw') or {})) if rd != 'table' else read_table(lp, cfg['table'])
                     if src.meta.get('_participant'):
                         part_extra.setdefault(p['sub'], src.meta['_participant'])
                     src.meta.pop('_participant', None)
@@ -1290,6 +1303,7 @@ def main(argv=None):
                 rr['regular_time_from_frame'] = src.meta['_regular_time_from_frame']
             # sidecars
             side = bw.nirs_sidecar(out, p['task'], cfg.get('sidecar_extra'))
+            side.update(facts_mod.sidecar(cfg))
             if cfg.get('epochs'):
                 # one released epoch per file (BIDS RecordingType epoched + EpochLength)
                 side['RecordingType'] = 'epoched'
@@ -1329,6 +1343,7 @@ def main(argv=None):
                                                  '; which channels are short is not stated in the source')
                 bw.write_json(os.path.join(ddir, stem + '_nirs.json'), side)
                 rr.setdefault('notes', []).append('ShortChannelCount moved to ShortChannelCountNote (no short_channel column)')
+            rows = facts_mod.channels_units(h, rows, cfg)
             bw.write_tsv(os.path.join(ddir, stem + '_channels.tsv'), h, rows)
             est = {}
             h, rows = bw.events_rows(out, est)
@@ -1551,6 +1566,9 @@ def main(argv=None):
                                    'rt_all')}
     summ['converter_commit'] = a.commit
     bw.write_json(os.path.join(a.out, 'code', 'summary.json'), summ)
+    if facts_mod.code_json(cfg):
+        bw.write_json(os.path.join(a.out, 'code', 'facts.json'), facts_mod.code_json(cfg))
+        report['facts'] = {k: {'value': v['value'], 'confidence': v['confidence']} for k, v in cfg['facts'].items()}
     bw.write_json(os.path.join(a.work, 'conversion_report.json'), report)
     tf = os.path.join(a.work, 'forbidden_tokens.txt')
     with open(tf, 'w', encoding='utf-8') as f:

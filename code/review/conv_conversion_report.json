@@ -31,10 +31,12 @@
       "events_src": 2,
       "events_out": 2,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 2060,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -79,10 +81,12 @@
       "events_src": 3,
       "events_out": 3,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 1990,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -127,10 +131,12 @@
       "events_src": 3,
       "events_out": 3,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 1350,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -175,10 +181,12 @@
       "events_src": 3,
       "events_out": 3,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 1810,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -223,10 +231,12 @@
       "events_src": 3,
       "events_out": 3,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 1530,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -271,10 +281,12 @@
       "events_src": 3,
       "events_out": 3,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 2160,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -319,10 +331,12 @@
       "events_src": 3,
       "events_out": 3,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 1900,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -367,10 +381,12 @@
       "events_src": 3,
       "events_out": 3,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 2080,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -415,10 +431,12 @@
       "events_src": 2,
       "events_out": 2,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 1840,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -463,10 +481,12 @@
       "events_src": 2,
       "events_out": 2,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 2300,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -511,10 +531,12 @@
       "events_src": 2,
       "events_out": 2,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 1530,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -559,10 +581,12 @@
       "events_src": 2,
       "events_out": 2,
       "ok": true,
-      "mne_ok": false,
-      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "mne_ok": true,
+      "mne_n_times": 1970,
+      "mne_n_ch": 6,
       "notes": [
         "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: \"30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual",
         "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
       ],
       "events_stats": {
@@ -599,5 +623,26 @@
   "n_source_unusable": 0,
   "allow_failures": false,
   "rt_all": true,
-  "seconds": 3.1
+  "seconds": 2.6,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760,
+        850
+      ],
+      "confidence": "device-spec"
+    },
+    "device": {
+      "value": "PortaDiver (waterproofed CW-NIRS developed from the Artinis PortaLite mini)",
+      "confidence": "paper"
+    },
+    "sampling_frequency": {
+      "value": 10.0,
+      "confidence": "paper"
+    },
+    "channel_kinds": {
+      "value": "raw light intensity (CW amplitude), 3 transmitters x 2 wavelengths, 1 receiver",
+      "confidence": "paper"
+    }
+  }
 }

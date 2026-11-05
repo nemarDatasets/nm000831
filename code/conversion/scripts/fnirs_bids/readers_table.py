@@ -6,7 +6,8 @@ Config block `table` (all keys from inspection of the release; nothing defaulted
   skiprows      rows to skip before the header (csv/xlsx), default 0
   header        True when the first (non-skipped) row holds column names (default True)
   sheet         xlsx sheet name or index (default 0)
-  mat_var       MATLAB variable holding the (time x channel) array; 'a.b' walks struct fields
+  mat_var       MATLAB variable holding the (time x channel) array; 'a.b' walks struct fields; a 3-D
+                (time x channel x kind) array is flattened per channel (col 3k+j = kind j of channel k+1)
   transpose     True when the array is channel x time
   time_col      column name/index of the time vector in seconds, or null
   time_scale    factor to convert time_col to seconds (e.g. 0.001 for ms), default 1
@@ -24,6 +25,9 @@ Config block `table` (all keys from inspection of the release; nothing defaulted
                 subtracted; the clock values themselves are never written
   keep_filled_rows  True: keep only rows whose signal columns are all filled (merged multi-stream exports where
                 other streams' rows leave the fNIRS columns empty, e.g. iMotions)
+  wavelength_actual  measured wavelength (nm) per selected signal column, in column order, when the release states per-column
+                values that differ from the nominal pair of the kind_map raw:<nominal> keys (wavelength_actual_source: where
+                stated); written as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual
   marker_text_col  column with text event codes (non-empty cells become events, trial_type = text)
   regular_time_from_frame  {"frame_col": index/name of a sample counter column, "fs": stated rate in Hz,
                 "fs_source": where the rate is stated}: time = t0 + (frame - frame0) / fs, t0 = first time_col value.
@@ -209,6 +213,10 @@ def _mat_array(path, var, transpose):
     a = np.asarray(o, dtype=float)
     if a.ndim == 1:
         a = a[:, None]
+    if a.ndim == 3:
+        # (time x channel x kind), e.g. a Shimadzu-export y(:,:,1..3) = HbO/HbR/HbT: flattened per channel in C order
+        # (col 3k = kind 1 of channel k+1, 3k+1 kind 2, ...), so the kinds of one channel stay adjacent
+        a = a.reshape(a.shape[0], -1)
     return a.T if transpose else a
 
 
@@ -315,6 +323,15 @@ def read_table(path, cfg) -> Recording:
     plist = cfg.get('pairs')
     if plist is not None and len(plist) != len(idx):
         raise ValueError(f'pairs lists {len(plist)} columns, {len(idx)} signal columns selected')
+    wact = cfg.get('wavelength_actual')
+    if wact is not None:
+        if len(wact) != len(idx):
+            raise ValueError(f'wavelength_actual lists {len(wact)} columns, {len(idx)} signal columns selected')
+        if not cfg.get('wavelength_actual_source'):
+            raise ValueError('wavelength_actual needs wavelength_actual_source (where the release states it)')
+        for w_, kd in zip(wact, kinds):
+            if not kd.startswith('raw:') or kd == 'raw:0' or abs(float(w_) - float(kd.split(':')[1])) > 25:
+                raise ValueError(f'wavelength_actual {w_} does not fit column kind {kd} (raw nominal within 25 nm)')
     for j_, (i, kd) in enumerate(zip(idx, kinds)):
         nm = names[i]
         if plist is not None:
@@ -336,7 +353,8 @@ def read_table(path, cfg) -> Recording:
             s = d = ch
         if kd.startswith('raw:'):
             w = float(kd.split(':')[1])
-            chans.append(Channel(s, d, wl.index(w) + 1 if w else 0, CW_AMPLITUDE, '', cfg.get('unit', '')))
+            chans.append(Channel(s, d, wl.index(w) + 1 if w else 0, CW_AMPLITUDE, '', cfg.get('unit', ''),
+                                 wavelength_actual=float(wact[j_]) if wact is not None else 0.0))
         else:
             chans.append(Channel(s, d, 0, PROCESSED, kd, cfg.get('unit', '')))
     stims = []
@@ -358,6 +376,10 @@ def read_table(path, cfg) -> Recording:
                      if plist is not None else
                      'signal table without a probe layout: source/detector indices are the table channel numbers'
                      if not prx else 'source/detector indices from the column names')
+    if wact is not None:
+        rec.notes.append(f"nominal wavelengths {wl} nm per column kind; the measured (actual) wavelength of each column, "
+                         f"as stated by the release ({cfg['wavelength_actual_source']}), is kept as SNIRF "
+                         "measurementList wavelengthActual and channels.tsv wavelength_actual")
     if rtf:
         rec.aux.append(('source_time_col_s', t_src, 's'))
         rec.meta['_regular_time_from_frame'] = rtf_stats

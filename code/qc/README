@@ -11,7 +11,7 @@
 ## Channels (channels.json, recordings.tsv, PNG)
 
 - Channels per recording: {"6": 12}; subjects 6; recordings per subject {"2": 6}.
-- Sources used {"3": 12}, detectors used {"1": 12}, S-D pairs {"3": 12}, wavelengths {"758,759,761,841,842": 12}.
+- Sources used {"3": 12}, detectors used {"1": 12}, S-D pairs {"3": 12}, wavelengths {"760,850": 12}.
 - Channel types: {"raw": 72}; short channels (pairs per recording): {"0": 12} ({"3D distance < 15 mm": 12}).
 - Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
 - Signal: {"n_channels_total": 72, "pct_channels_flat_gt50": 0.0, "pct_channels_nan_gt50": 0.0, "pct_channels_saturated_gt5": 0.0, "sci_median_of_recordings": 0.990537, "cardiac_frac_median_of_recordings": 0.057951}.

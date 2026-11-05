@@ -1,3 +1,8 @@
+1.0.5
+  - sourcedata/figshare_23816817/ unchanged (18 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that named release participant codes removed from code/ (the source-code to label mapping is kept only in sourcedata/subject_map.tsv).
+
 1.0.4
   - README title set to the deposited dataset name (version 1.0.3 showed the source title in the README heading; dataset_description Name was and stays unchanged). No data or other metadata change.
 1.0.3
