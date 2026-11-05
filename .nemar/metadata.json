@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)",
+  "description": "Continuous-wave fNIRS recordings from six trained freedivers performing sled-assisted dives to two depths (15 m and 42 m), acquired with the PortaDiver, a wearable Artinis PortaLite-based system. Each recording is a dive trial window spanning 45 s before to 45 s after the dive and includes start, bottom and end event markers. The data were converted to BIDS-NIRS (SNIRF) from the public figshare release that accompanies a study of cerebral haemodynamic and systemic physiological changes during freediving.",
+  "methods_description": "The PortaDiver is a dual-length, spatially resolved CW-NIRS system with three transmitters and one receiver, at source-detector distances of 30, 35 and 40 mm. It uses wavelengths of about 758-761 nm and 841-842 nm. Raw light intensity was sampled at 10 Hz during dive trials to 15 m and 42 m. Event markers were 'Start dive', 'Bottom of dive' and 'End dive'.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Bonnelycke, Eva-Maria": {},
     "Giacon, Tommaso Antonio": {
@@ -32,6 +37,30 @@
     "Wu, Jingyi": {},
     "McKnight, J. Chris": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "freediving"
+    },
+    {
+      "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "Diving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "breath-hold"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.23816817.v1",
@@ -54,45 +83,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "1.58 MB (13 files)"
+    "4.50 MB (32 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".xlsx"
   ],
-  "description": "Continuous-wave near-infrared spectroscopy (fNIRS) recordings from trained freedivers performing sled-assisted dives to two depths (15 m and 42 m), acquired with a wearable PortaDiver (Artinis PortaLite-based) system at 10 Hz. Each recording is a trial window spanning 45 s before to 45 s after the dive, with dive-phase event markers. The data support analysis of cerebral hemodynamic and systemic physiological responses to deep breath-hold diving, and are provided here converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Cerebral oxygenation was measured with the PortaDiver, a wearable dual-length, spatially resolved CW-NIRS system with three transmitters (30, 35 and 40 mm source-detector distances) and one receiver, at two wavelengths per transmitter, sampled at 10 Hz. Events marked 'Start dive', 'Bottom of dive' and 'End dive'. Arterial blood gas data were collected in the original release but were not converted.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "freediving"
-    },
-    {
-      "term": "cerebral hemodynamics"
-    },
-    {
-      "term": "breath-hold diving"
-    },
-    {
-      "term": "Diving",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
-    }
-  ],
-  "source_hash": "3515a9608f6f0f6a25f8d1db8840524b973e60a9a72dee21534ac879f181a8e9"
+  "source_hash": "4e7b00da956d76ea5a32b8f2e2b61d74aa25d1e3da458cb3086d3db48771ceaa"
 }
