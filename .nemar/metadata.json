@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)",
-  "description": "Continuous-wave fNIRS recordings from six trained freedivers performing sled-assisted dives to two depths (15 m and 42 m), acquired with the PortaDiver, a wearable Artinis PortaLite-based system. Each recording is a dive trial window spanning 45 s before to 45 s after the dive and includes start, bottom and end event markers. The data were converted to BIDS-NIRS (SNIRF) from the public figshare release that accompanies a study of cerebral haemodynamic and systemic physiological changes during freediving.",
-  "methods_description": "The PortaDiver is a dual-length, spatially resolved CW-NIRS system with three transmitters and one receiver, at source-detector distances of 30, 35 and 40 mm. It uses wavelengths of about 758-761 nm and 841-842 nm. Raw light intensity was sampled at 10 Hz during dive trials to 15 m and 42 m. Event markers were 'Start dive', 'Bottom of dive' and 'End dive'.",
+  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from trained freedivers performing sled-assisted dives to two depths (15 m and 42 m). Data were acquired with the waterproofed PortaDiver CW-NIRS system at 10 Hz, covering windows from 45 s before to 45 s after each dive. This is a BIDS-NIRS (SNIRF) conversion of a public figshare release, covering 6 subjects and 12 recordings. The recordings accompany a study of cerebral hemodynamic and systemic physiological changes during deep freediving.",
+  "methods_description": "Recordings used the PortaDiver, a waterproofed dual-length, spatially resolved CW-NIRS device developed from the Artinis PortaLite mini. It has three transmitters (30, 35 and 40 mm separations) and one receiver, with two wavelengths per transmitter, sampled at 10 Hz. Raw light intensity was stored as CW amplitude channels, with dive events (start, bottom, end) as markers. Each file is a trial window from 45 s before to 45 s after the dive.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,23 +42,19 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "freediving"
     },
     {
       "term": "cerebral hemodynamics"
     },
     {
-      "term": "Diving",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
+      "term": "diving"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "breath-hold"
+      "term": "hypoxia"
     }
   ],
   "related_identifiers": [
@@ -89,7 +85,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.50 MB (32 files)"
+    "6.12 MB (44 files)"
   ],
   "formats": [
     ".json",
@@ -103,5 +99,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "4e7b00da956d76ea5a32b8f2e2b61d74aa25d1e3da458cb3086d3db48771ceaa"
+  "source_hash": "6f761170d577e83ed7c370497b0dfee457c8dcb4304a1f42224594662eba25a2"
 }
