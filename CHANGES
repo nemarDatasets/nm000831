@@ -1,3 +1,7 @@
+1.0.3
+  - Acquisition facts filled from written sources, with provenance (README Data provenance table, FactsProvenance in *_nirs.json, code/facts.json; the device-spec value is flagged): wavelengths nominal 760/850 nm (device-spec: PortaLite Mini leaflet rev. 1601, "Standard nominal 760 and 850 nm"); device PortaDiver, developed from the Artinis PortaLite mini (paper); sampling frequency 10 Hz (paper); channel kinds raw light intensity, 3 transmitters x 2 wavelengths, 1 receiver (paper).
+  - The measured wavelength of each column stated by the release (761/842, 759/841, 758/841 nm; same values in the paper) is kept per channel in channels.tsv wavelength_actual and SNIRF measurementList wavelengthActual; the SNIRF probe lists the nominal pair, so every source-detector pair has the same wavelengths.
+  - The files now load in MNE-Python (mne.io.read_raw_snirf and mne_bids.read_raw_bids, 12 of 12); the Known issues sentence about the failed MNE read was removed. Signal values, time vectors and events unchanged. Signal unit still not stated (Known issue kept).
 1.0.2
   - sourcedata/figshare_23816817/ unchanged (18 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.

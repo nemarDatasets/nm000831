@@ -1,4 +1,4 @@
-# Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)
+# Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -34,13 +34,26 @@ Raw NIRS and arterial blood gas data included in the analysis for the following 
 - PortaDiver (Artinis PortaLite-based) CW-NIRS xlsx per subject and dive depth (Subject <k>_<15m|42m>_NIRS.xlsx): row 1 column titles, row 2 per-column wavelengths, then one row per sample at 10 Hz; columns 2-7 raw intensity of three transmitters x two wavelengths with one receiver; column 9 event text ('Start dive', 'Bottom of dive', 'End dive').
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 0 of 12 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- 12 of 12 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
-- Notes from the readers: source/detector of each column as stated by the release (paper (PMC11687848): "The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver); time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): "During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz." Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive).
+- Notes from the readers: nominal wavelengths [760.0, 850.0] nm per column kind; the measured (actual) wavelength of each column, as stated by the release (row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841; the paper (PMC11687848) gives the same per-optode values: "30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)"), is kept as SNIRF measurementList wavelengthActual and channels.tsv wavelength_actual; source/detector of each column as stated by the release (paper (PMC11687848): "The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver); time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): "During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz." Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 760, 850 | PortaLite Mini Leaflet rev. 1601 (Artinis Medical Systems), https://neurolite.ch/sites/default/files/Brochure%20PortaLite%20Mini_0.pdf; device named by the p... | WAVELENGTHS Standard nominal 760 and 850 nm, others possible. | device-spec |
+| Device | PortaDiver (waterproofed CW-NIRS developed from the Artinis PortaLite mini) | Bonnelycke et al. 2024, Am J Physiol Regul Integr Comp Physiol, doi:10.1152/ajpregu.00085.2024 (PMC11687848), Methods | The waterproofed NIRS device used for the following experimental protocol, called the “PortaDiver,” was developed from an existing CW-NIRS system used in humans (PortaLite mini, Artinis Medical Systems BV, Einsteinweg, The Netherlands). | paper |
+| Sampling frequency (Hz) | 10.0 | Bonnelycke et al. 2024, doi:10.1152/ajpregu.00085.2024 (PMC11687848) | During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz. | paper |
+| Channel kinds | raw light intensity (CW amplitude), 3 transmitters x 2 wavelengths, 1 receiver | Bonnelycke et al. 2024 (PMC11687848); release row 2 (per-column wavelengths) | The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode) | paper |
+
+- Flag: Wavelengths (nm) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Wavelengths (nm): Nominal pair of the PortaLite mini, from which the PortaDiver was developed (paper). The release states the measured wavelength of every column (row 2 of each file: 761, 842, 759, 841, 758, 841 nm; the paper gives the same per-optode values); these are kept per channel as channels.tsv wavelength_actual and SNIRF measurementList wavelengthActual. MNE-Python needs every source-detector pair at th...
 
 ## Known issues
 
-- 12 of 12 converted files do not open with mne.io.read_raw_snirf (MNE-Python): mne.io.read_raw_snirf expects every source-detector pair at the same set of wavelengths (the BIDS validator accepts them).
 - The signal unit is not stated (channels.tsv units n/a; values about 1-2).
 - Each file is a dive trial window (45 s before to 45 s after the dive), not a whole session.
 
@@ -57,7 +70,7 @@ Raw NIRS and arterial blood gas data included in the analysis for the following 
 
 - each file is a dive trial window (45 s before to 45 s after the dive), not the whole session.
 - signal unit not stated (values ~1-2, possibly normalised) -> n/a.
-- five distinct nominal wavelengths (758, 759, 761, 841, 842 nm) as stated per optode; source-detector distances 30/35/40 mm stated by the paper, no optode coordinates.
+- each optode's measured wavelengths as stated by the release (761/842, 759/841, 758/841 nm) are kept as channels.tsv wavelength_actual and SNIRF wavelengthActual; the nominal pair 760/850 nm comes from the PortaLite Mini specification (device-spec, flagged); source-detector distances 30/35/40 mm stated by the paper, no optode coordinates.
 - the Subject <k>_BGA.xlsx blood-gas tables are not converted.
 
 ## Source data, code and quality checks (version 1.0.2)
