@@ -1,0 +1,160 @@
+{
+ "cid": "figshare:23816817",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/23816817",
+ "time": "2026-11-04T13:52:39Z",
+ "recordings": [
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 4_15m_NIRS.xlsx",
+   "size": 97259,
+   "n_samples": 1901,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 4_15m: 1901 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 2_42m_NIRS.xlsx",
+   "size": 96700,
+   "n_samples": 1811,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 2_42m: 1811 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 2_15m_NIRS.xlsx",
+   "size": 73920,
+   "n_samples": 1351,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 2_15m: 1351 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 6_42m_NIRS.xlsx",
+   "size": 100750,
+   "n_samples": 1971,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 6_42m: 1971 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 5_42m_NIRS.xlsx",
+   "size": 119238,
+   "n_samples": 2301,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 5_42m: 2301 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 1_42m_NIRS.xlsx",
+   "size": 103765,
+   "n_samples": 1991,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 1_42m: 1991 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 6_15m_NIRS.xlsx",
+   "size": 79245,
+   "n_samples": 1531,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 6_15m: 1531 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 3_42m_NIRS.xlsx",
+   "size": 110020,
+   "n_samples": 2161,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 3_42m: 2161 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 1_15m_NIRS.xlsx",
+   "size": 109217,
+   "n_samples": 2061,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 1_15m: 2061 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 3_15m_NIRS.xlsx",
+   "size": 80523,
+   "n_samples": 1531,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 3_15m: 1531 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 5_15m_NIRS.xlsx",
+   "size": 96351,
+   "n_samples": 1841,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 5_15m: 1841 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  },
+  {
+   "format": "generic:xlsx",
+   "path": "Subject 4_42m_NIRS.xlsx",
+   "size": 105560,
+   "n_samples": 2081,
+   "fs": null,
+   "fs_src": null,
+   "n_series": 9,
+   "duration_s": null,
+   "why": "sheet Subject 4_42m: 2081 rows x 9 cols, fs=None (), dur=Nones, tokens=['wavelength']"
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "xlsx": 18
+ },
+ "n_files": 18,
+ "bytes": 1232278,
+ "n_entries": 18,
+ "bids_dirs": [],
+ "kind_counts": {
+  "generic": 18
+ },
+ "generic_derivative_skipped": 0,
+ "generic_candidates": 18,
+ "state": "measured",
+ "seconds": 1.9,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

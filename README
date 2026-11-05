@@ -60,3 +60,9 @@ Raw NIRS and arterial blood gas data included in the analysis for the following 
 - five distinct nominal wavelengths (758, 759, 761, 841, 842 nm) as stated per optode; source-detector distances 30/35/40 mm stated by the paper, no optode coordinates.
 - the Subject <k>_BGA.xlsx blood-gas tables are not converted.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_23816817/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- sourcedata/paper/10.1152_ajpregu.00085.2024.pdf: open-access PDF of the paper (CC-BY).

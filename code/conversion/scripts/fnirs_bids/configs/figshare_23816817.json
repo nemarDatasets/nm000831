@@ -1,0 +1,73 @@
+{
+ "reader": "table",
+ "include_regex": "(^|/)Subject \\d+_(?:15|42)m_NIRS\\.xlsx$",
+ "subject_regex": "Subject (\\d+)_",
+ "acq_regex": "_(15m|42m)_NIRS",
+ "task": "dive",
+ "table": {
+  "kind": "xlsx",
+  "sheet": 0,
+  "skiprows": 2,
+  "header": false,
+  "time_col": null,
+  "fs": 10,
+  "fs_source": "dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive",
+  "columns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "kind_map": {
+   "raw:761": "^col1$",
+   "raw:842": "^col2$",
+   "raw:759": "^col3$",
+   "raw:841": "^col(4|6)$",
+   "raw:758": "^col5$"
+  },
+  "kind_source": "row 2 of every file states the wavelength of each column: 761, 842, 759, 841, 758, 841 (row 1 'Sample number, Wavelength (nm), ..., Events'; lane 7 tables inspection fb-l7t2-insp-0620); raw light intensity per paper (\"changes in light intensity were measured\")",
+  "pairs": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    1
+   ]
+  ],
+  "pairs_source": "paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver",
+  "marker_text_col": 8
+ },
+ "table_note": "PortaDiver (Artinis PortaLite-based) CW-NIRS xlsx per subject and dive depth (Subject <k>_<15m|42m>_NIRS.xlsx): row 1 column titles, row 2 per-column wavelengths, then one row per sample at 10 Hz; columns 2-7 raw intensity of three transmitters x two wavelengths with one receiver; column 9 event text ('Start dive', 'Bottom of dive', 'End dive').",
+ "known_gaps": [
+  "each file is a dive trial window (45 s before to 45 s after the dive), not the whole session",
+  "signal unit not stated (values ~1-2, possibly normalised) -> n/a",
+  "five distinct nominal wavelengths (758, 759, 761, 841, 842 nm) as stated per optode; source-detector distances 30/35/40 mm stated by the paper, no optode coordinates",
+  "the Subject <k>_BGA.xlsx blood-gas tables are not converted"
+ ],
+ "known_issues": [
+  "The signal unit is not stated (channels.tsv units n/a; values about 1-2)",
+  "Each file is a dive trial window (45 s before to 45 s after the dive), not a whole session"
+ ],
+ "name": "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
+ "name_evidence": "paper title (README paper reference); the figshare title is a truncated citation string, and NEMAR dataset creation failed twice with it (review P3-1)"
+}

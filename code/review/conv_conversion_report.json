@@ -1,0 +1,603 @@
+{
+  "id": "figshare_23816817",
+  "cid": "figshare:23816817",
+  "format": "table",
+  "formats_seen": {
+    "table": 12,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 12,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-dive_acq-15m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 2060,
+      "n_times_out": 2060,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 2,
+      "events_out": 2,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 2,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 2,
+      "events_tsv": 2,
+      "events_max_onset_s": 161.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 206.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-01/nirs/sub-01_task-dive_acq-42m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 1990,
+      "n_times_out": 1990,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 3,
+      "events_out": 3,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 3,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 3,
+      "events_tsv": 3,
+      "events_max_onset_s": 154.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 199.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-dive_acq-15m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 1350,
+      "n_times_out": 1350,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.999999999999991,
+      "fs_out": 9.999999999999991,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 3,
+      "events_out": 3,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 3,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 3,
+      "events_tsv": 3,
+      "events_max_onset_s": 90.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 135.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-dive_acq-42m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 1810,
+      "n_times_out": 1810,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 3,
+      "events_out": 3,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 3,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 3,
+      "events_tsv": 3,
+      "events_max_onset_s": 136.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 181.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-dive_acq-15m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 1530,
+      "n_times_out": 1530,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000036,
+      "fs_out": 10.000000000000036,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 3,
+      "events_out": 3,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 3,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 3,
+      "events_tsv": 3,
+      "events_max_onset_s": 108.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 153.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-dive_acq-42m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 2160,
+      "n_times_out": 2160,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 3,
+      "events_out": 3,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 3,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 3,
+      "events_tsv": 3,
+      "events_max_onset_s": 171.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 216.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-dive_acq-15m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 1900,
+      "n_times_out": 1900,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 3,
+      "events_out": 3,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 3,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 3,
+      "events_tsv": 3,
+      "events_max_onset_s": 145.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 190.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-dive_acq-42m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 2080,
+      "n_times_out": 2080,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 3,
+      "events_out": 3,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 3,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 3,
+      "events_tsv": 3,
+      "events_max_onset_s": 163.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 208.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-dive_acq-15m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 1840,
+      "n_times_out": 1840,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 2,
+      "events_out": 2,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 2,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 2,
+      "events_tsv": 2,
+      "events_max_onset_s": 139.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 184.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-dive_acq-42m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 2300,
+      "n_times_out": 2300,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 2,
+      "events_out": 2,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 2,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 2,
+      "events_tsv": 2,
+      "events_max_onset_s": 185.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 230.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-dive_acq-15m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 1530,
+      "n_times_out": 1530,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000036,
+      "fs_out": 10.000000000000036,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 2,
+      "events_out": 2,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 2,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 2,
+      "events_tsv": 2,
+      "events_max_onset_s": 108.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 153.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-dive_acq-42m_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 1970,
+      "n_times_out": 1970,
+      "n_ch_src": 6,
+      "n_ch_out": 6,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 2,
+      "events_out": 2,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: NIRS channels not ordered correctly. The number of channels must be a multiple of 5 values, but 6 channels were provided.",
+      "notes": [
+        "source/detector of each column as stated by the release (paper (PMC11687848): \"The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)\" -> columns 2-3 transmitter 1 (30 mm), 4-5 transmitter 2 (35 mm), 6-7 transmitter 3 (40 mm), one receiver)",
+        "time = sample index / 10 Hz (dataset paper Bønnelycke et al. 2024 Am J Physiol Regul Integr Comp Physiol doi 10.1152/ajpregu.00085.2024 (PMC11687848; data availability cites figshare 23816817): \"During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.\" Cross-check: 'Start dive' at sample 450 in every file and the paper extracts 45 s before the start of the dive)"
+      ],
+      "events_stats": {
+        "raw_rows": 2,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 2,
+      "events_tsv": 2,
+      "events_max_onset_s": 152.0,
+      "events_min_onset_s": 45.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 197.0,
+      "pos_dim": 0,
+      "n_channels": 6,
+      "types": {
+        "NIRSCWAMPLITUDE": 6
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 12
+  },
+  "subjects": 6,
+  "subjects_census": "6",
+  "subjects_expected": null,
+  "events_beyond_recording_ok": [],
+  "hours": 0.626,
+  "n_ok": 12,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 3.1
+}

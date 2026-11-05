@@ -1,0 +1,9 @@
+Paper: Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths
+DOI: https://doi.org/10.1152/ajpregu.00085.2024
+Journal / year: American Journal of Physiology-Regulatory, Integrative and Comparative Physiology 2024
+File: 10.1152_ajpregu.00085.2024.pdf (sha256 1f3aa2f32d7138e79bc66fe80bbdcab46a3105eaa6233c4d0b8da125b36d972c, 1829404 bytes)
+Downloaded from: https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf (final URL https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/30878/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf;jsessionid=1FF3523BDCF47132B4558E2B72EEDC3B?sequence=1)
+Version: submittedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W4402302242 location https://hdl.handle.net/10023/30878 field "license" = 'cc-by'; retrieved 2026-11-05T11:19:05Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
