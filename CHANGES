@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/figshare_23816817/ unchanged (18 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)" (was "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (18 files, 1,232,278 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 873f107edd, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
