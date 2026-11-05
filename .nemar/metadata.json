@@ -1,0 +1,98 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Bonnelycke, Eva-Maria": {},
+    "Giacon, Tommaso Antonio": {
+      "orcid": "0000-0002-1155-0628",
+      "affiliations": [
+        {
+          "name": "Azienda Ospedaliera di Padova",
+          "identifier": "https://ror.org/04bhk6583",
+          "scheme": "ROR"
+        },
+        {
+          "name": "University of Padua",
+          "identifier": "https://ror.org/00240q980",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Bosco, Gerardo": {},
+    "Kainerstorfer, Jana M.": {},
+    "Paganini, Matteo": {
+      "orcid": "0000-0002-7556-6928",
+      "affiliations": [
+        {
+          "name": "Laboratory of Environmental and Respiratory Physiology, Department of Biomedical Sciences, University of Padova, Padova, Italy"
+        }
+      ]
+    },
+    "Ruesch, Alexander": {},
+    "Wu, Jingyi": {},
+    "McKnight, J. Chris": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.23816817.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1152/ajpregu.00085.2024",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000831",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000831",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.58 MB (13 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Continuous-wave near-infrared spectroscopy (fNIRS) recordings from trained freedivers performing sled-assisted dives to two depths (15 m and 42 m), acquired with a wearable PortaDiver (Artinis PortaLite-based) system at 10 Hz. Each recording is a trial window spanning 45 s before to 45 s after the dive, with dive-phase event markers. The data support analysis of cerebral hemodynamic and systemic physiological responses to deep breath-hold diving, and are provided here converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Cerebral oxygenation was measured with the PortaDiver, a wearable dual-length, spatially resolved CW-NIRS system with three transmitters (30, 35 and 40 mm source-detector distances) and one receiver, at two wavelengths per transmitter, sampled at 10 Hz. Events marked 'Start dive', 'Bottom of dive' and 'End dive'. Arterial blood gas data were collected in the original release but were not converted.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "freediving"
+    },
+    {
+      "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "breath-hold diving"
+    },
+    {
+      "term": "Diving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
+    }
+  ],
+  "source_hash": "3515a9608f6f0f6a25f8d1db8840524b973e60a9a72dee21534ac879f181a8e9"
+}
