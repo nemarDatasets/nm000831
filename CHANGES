@@ -1,3 +1,5 @@
+1.0.4
+  - README title set to the deposited dataset name (version 1.0.3 showed the source title in the README heading; dataset_description Name was and stays unchanged). No data or other metadata change.
 1.0.3
   - Acquisition facts filled from written sources, with provenance (README Data provenance table, FactsProvenance in *_nirs.json, code/facts.json; the device-spec value is flagged): wavelengths nominal 760/850 nm (device-spec: PortaLite Mini leaflet rev. 1601, "Standard nominal 760 and 850 nm"); device PortaDiver, developed from the Artinis PortaLite mini (paper); sampling frequency 10 Hz (paper); channel kinds raw light intensity, 3 transmitters x 2 wavelengths, 1 receiver (paper).
   - The measured wavelength of each column stated by the release (761/842, 759/841, 758/841 nm; same values in the paper) is kept per channel in channels.tsv wavelength_actual and SNIRF measurementList wavelengthActual; the SNIRF probe lists the nominal pair, so every source-detector pair has the same wavelengths.
