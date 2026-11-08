@@ -27,6 +27,109 @@
       "confidence": "paper",
       "source": "Bonnelycke et al. 2024 (PMC11687848); release row 2 (per-column wavelengths)",
       "quote": "The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)"
+    },
+    "device.make": {
+      "value": "Artinis Medical Systems (marinized PortaDiver)",
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 2, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "was developed from an existing CW-NIRS system used in humans (PortaLite mini, Artinis Medical Systems BV, Einsteinweg, The Netherlands)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.model": {
+      "value": "PortaDiver (waterproofed PortaLite mini)",
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 2, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "was developed from an existing CW-NIRS system used in humans (PortaLite mini, Artinis Medical Systems BV, Einsteinweg, The Netherlands)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        758,
+        759,
+        761,
+        841,
+        842
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 2, paragraph 18 (paper/report match 2026-11-08)",
+      "quote": "that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)",
+      "note": "paper/report match verdict disagree: the deposited data show 760, 850; the data were kept (per-optode measured pairs 761/842 (30 mm), 759/841 (35 mm), 758/841 (40 mm); no nominal pair stated)"
+    },
+    "device.sampling_rate_hz": {
+      "value": 10,
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 2, paragraph 18 (paper/report match 2026-11-08)",
+      "quote": "During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_channels": {
+      "value": 3,
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 4, paragraph 35 (paper/report match 2026-11-08)",
+      "quote": "measurements were extracted for all three channels of the PortaDiver NIRS system",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.sd_distance_mm": {
+      "value": [
+        30,
+        35,
+        40
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 2, paragraph 18 (paper/report match 2026-11-08)",
+      "quote": "that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (the paper calls them tissue depths; they are the three source-detector separations of the spatially resolved sensor)"
+    },
+    "placement.holder": {
+      "value": "single sensor head above one eyebrow, under a double-layered silicon swimming cap",
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 3, paragraph 24 (paper/report match 2026-11-08)",
+      "quote": "The PortaDiver sensor head was placed above one eyebrow covering the prefrontal cortex under the divers || double-layered silicon swimming cap to reduce movement and light interference",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "prefrontal cortex"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 3, paragraph 24 (paper/report match 2026-11-08)",
+      "quote": "The PortaDiver sensor head was placed above one eyebrow covering the prefrontal cortex",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 6,
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 2, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "Subjects Six trained and healthy freedivers participated in the study.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_mean": {
+      "value": 51.0,
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 1, paragraph 0 (paper/report match 2026-11-08)",
+      "quote": "Six freedivers (51.0 ± 12.6 yr; means ± SD)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_sd": {
+      "value": 12.6,
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 1, paragraph 0 (paper/report match 2026-11-08)",
+      "quote": "Six freedivers (51.0 ± 12.6 yr; means ± SD)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 1, paragraph 0 (paper/report match 2026-11-08)",
+      "quote": "Six freedivers (51.0 ± 12.6 yr; means ± SD)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "paper doi:10.1152/ajpregu.00085.2024, page 2, paragraph 20 (paper/report match 2026-11-08)",
+      "quote": "Six trained and healthy freedivers participated in the study.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (trained freedivers, mean age 51)"
     }
   },
   "confidence_classes": {

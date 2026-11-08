@@ -1,0 +1,292 @@
+{
+ "nm": "nm000831",
+ "written_utc": "2026-11-08T16:54:43Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000831",
+  "branch": "main",
+  "sha": "ff8ec18c75282d530103c879621ed828b5212787",
+  "commit_date": "2026-11-05T21:19:01+00:00",
+  "commit_subject": "1.0.5: add sourcedata/ (original release, 18 files), code/ (conversion code b4f70f8127, review, gate), code/qc/ (units, channels), sourcedata/paper/ (OA PDF)",
+  "cloned_utc": "2026-11-08T15:28:05Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1152/ajpregu.00085.2024",
+  "title": "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf",
+  "indexed_text": "text/nm000831__0.txt",
+  "kind": "paper",
+  "first_author": "Eva‐Maria S. Bønnelycke",
+  "year": 2024,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000831.txt",
+  "meta": "text/nm000831.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "source data at figshare 10.6084/m9.figshare.23816817.v1",
+    "deposit": "ReferencesAndLinks https://doi.org/10.6084/m9.figshare.23816817.v1 and doi 10.1152/ajpregu.00085.2024",
+    "quote": "Source data for this study are openly available at https://doi. org/10.6084/m9.",
+    "location": "page 13",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 13, paragraph 107 of text/nm000831__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "6 trained freedivers, dives to 15 m and 42 m",
+    "deposit": "6 sub-* folders, 12 recordings (one per depth)",
+    "quote": "Subjects Six trained and healthy freedivers participated in the study.",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 20 of text/nm000831__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "sled-assisted breath-hold dives to 15 m and 42 m",
+    "deposit": "TaskName dive",
+    "quote": "Participant divers performed two sled-assisted breath-hold dives, one to 15 m and one to 42 m of depth",
+    "location": "page 13",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 13, paragraph 105 of text/nm000831__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "PortaDiver (from Artinis PortaLite mini), 10 Hz, three channels at 30/35/40 mm",
+    "deposit": "10 Hz, 3 sources, 1 detector, 3 pairs; vendor Artinis PortaLite",
+    "quote": "During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 18 of text/nm000831__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Bønnelycke E-MS, Giacon TA, Bosco G, Kainerstorfer JM, Paganini M, Ruesch A, Wu J, McKnight JC",
+    "deposit": "same eight authors"
+   },
+   {
+    "what": "dates",
+    "paper": "Am J Physiol Regul Integr Comp Physiol 2024",
+    "deposit": "figshare 23816817 v1 (2023)"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "Artinis Medical Systems (marinized PortaDiver)",
+    "quote": "was developed from an existing CW-NIRS system used in humans (PortaLite mini, Artinis Medical Systems BV, Einsteinweg, The Netherlands)",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 17 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "PortaDiver (waterproofed PortaLite mini)",
+    "quote": "was developed from an existing CW-NIRS system used in humans (PortaLite mini, Artinis Medical Systems BV, Einsteinweg, The Netherlands)",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 17 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-01/nirs/sub-01_task-dive_acq-15m_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     758,
+     759,
+     761,
+     841,
+     842
+    ],
+    "quote": "that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 18 of text/nm000831__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "per-optode measured pairs 761/842 (30 mm), 759/841 (35 mm), 758/841 (40 mm); no nominal pair stated"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.0,
+    "file": "sub-01/nirs/sub-01_task-dive_acq-15m_nirs.json (SamplingFrequency; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": 10,
+    "quote": "During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz.",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 18 of text/nm000831__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 3,
+    "file": "sub-01/nirs/sub-01_task-dive_acq-15m_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 3,
+    "quote": "measurements were extracted for all three channels of the PortaDiver NIRS system",
+    "location": "page 4",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 4, paragraph 35 of text/nm000831__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": [
+     30,
+     35,
+     40
+    ],
+    "quote": "that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 18 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "the paper calls them tissue depths; they are the three source-detector separations of the spatially resolved sensor"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "single sensor head above one eyebrow, under a double-layered silicon swimming cap",
+    "quote": "The PortaDiver sensor head was placed above one eyebrow covering the prefrontal cortex under the divers || double-layered silicon swimming cap to reduce movement and light interference",
+    "location": "page 3",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 3, paragraph 24 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex"
+    ],
+    "quote": "The PortaDiver sensor head was placed above one eyebrow covering the prefrontal cortex",
+    "location": "page 3",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 3, paragraph 24 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 6,
+    "file": "sub-* folders (6); participants.tsv rows 6"
+   },
+   "paper": {
+    "value": 6,
+    "quote": "Subjects Six trained and healthy freedivers participated in the study.",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 20 of text/nm000831__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 51.0,
+    "quote": "Six freedivers (51.0 ± 12.6 yr; means ± SD)",
+    "location": "page 1",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 1, paragraph 0 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 12.6,
+    "quote": "Six freedivers (51.0 ± 12.6 yr; means ± SD)",
+    "location": "page 1",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 1, paragraph 0 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "Six freedivers (51.0 ± 12.6 yr; means ± SD)",
+    "location": "page 1",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 1, paragraph 0 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Six trained and healthy freedivers participated in the study.",
+    "location": "page 2",
+    "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 20 of text/nm000831__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "trained freedivers, mean age 51"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Human Ethical Committee of the Department of Biomedical Science at the University of Padova",
+   "quote": "was approved by the Human Ethical Committee of the Department of Biomedical Science at the University of Padova (No. HEC-DSB/03-18)",
+   "location": "page 2",
+   "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 16 of text/nm000831__0.txt]"
+  },
+  "protocol_number": {
+   "value": "HEC-DSB/03-18",
+   "quote": "University of Padova (No. HEC-DSB/03-18)",
+   "location": "page 2",
+   "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 16 of text/nm000831__0.txt]"
+  },
+  "consent": {
+   "value": "informed written consent from all participants",
+   "quote": "Informed written consent was provided by all experimental participants before the start of the study.",
+   "location": "page 2",
+   "source": "https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1152/ajpregu.00085.2024; page 2, paragraph 16 of text/nm000831__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)",
+  "parsed": {
+   "surname": "Bønnelycke",
+   "year": 2024
+  },
+  "document_first_author": "Eva‐Maria S. Bønnelycke",
+  "document_year": 2024,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}

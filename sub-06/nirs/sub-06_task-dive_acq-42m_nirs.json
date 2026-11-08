@@ -35,5 +35,7 @@
       "Source": "Bonnelycke et al. 2024 (PMC11687848); release row 2 (per-column wavelengths)",
       "Quote": "The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)"
     }
-  }
+  },
+  "Manufacturer": "Artinis Medical Systems (marinized PortaDiver)",
+  "ManufacturersModelName": "PortaDiver (waterproofed PortaLite mini)"
 }

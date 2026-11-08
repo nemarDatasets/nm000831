@@ -33,5 +33,9 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1152/ajpregu.00085.2024).",
-  "DatasetVersion": "1.0.4"
+  "DatasetVersion": "1.0.4",
+  "EthicsApprovals": [
+    "was approved by the Human Ethical Committee of the Department of Biomedical Science at the University of Padova (No. HEC-DSB/03-18)",
+    "University of Padova (No. HEC-DSB/03-18)"
+  ]
 }
