@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from six trained freedivers performing sled-assisted dives to two depths (15 m and 42 m). Recordings were made with the waterproofed PortaDiver CW-NIRS device, which has three source-detector separations and two wavelengths. Each file covers a dive trial window from 45 s before to 45 s after the dive. The data were converted to BIDS-NIRS (SNIRF) from the original figshare release, which accompanies a study of cerebral haemodynamic and systemic physiological changes during breath-hold diving.",
-  "methods_description": "Cerebral haemodynamics were recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS system developed from the Artinis PortaLite mini. It has three transmitters (30, 35 and 40 mm separation) and one receiver, with two wavelengths per transmitter (about 758-761 nm and 841-842 nm). Events marked 'Start dive', 'Bottom of dive' and 'End dive' were recorded for each sled-assisted dive to 15 m or 42 m. Raw light-intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cerebral haemodynamics from trained freedivers performing sled-assisted dives to two depths (15 m and 42 m). Data were acquired with the waterproofed PortaDiver CW-NIRS device at 10 Hz, using three source-detector separations and two wavelengths each. The release contains 12 dive-trial windows (45 s before to 45 s after each dive) from 6 subjects, converted to BIDS-NIRS (SNIRF) from the original figshare deposit.",
+  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed dual-length, spatially resolved CW-NIRS system developed from the Artinis PortaLite mini. It has three transmitters (30, 35 and 40 mm separation) and one receiver, with two wavelengths per transmitter (about 758-761 nm and 841-842 nm). Event markers labelled the start of the dive, the bottom of the dive and the end of the dive. Each trial covers 45 s before to 45 s after the dive.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,24 +42,22 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "freediving"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "cerebral hemodynamics"
     },
     {
-      "term": "Diving",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
-    },
-    {
-      "term": "cerebral haemodynamics"
+      "term": "diving"
     },
     {
       "term": "breath-hold"
     },
     {
-      "term": "hypoxia"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -104,5 +102,25 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "892c2c2ee9b9ff627b196751ce462ade32a328030dca8e04a23b700d464d78c4"
+  "funding_references": [
+    {
+      "funder_name": "Office of Naval Research",
+      "award_number": "N00014-21-1-2303"
+    },
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "R43-EB030625",
+      "award_title": "NIH/NIBIB SBIR"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "award_number": "2025901",
+      "award_title": "NSF SBIR"
+    },
+    {
+      "funder_name": "Office of Naval Research",
+      "award_number": "N00014-20-1-2579"
+    }
+  ],
+  "source_hash": "44d26cbccfa286692bb4268fc89f20143d247a2b97b087fda74e505319b0aee6"
 }
