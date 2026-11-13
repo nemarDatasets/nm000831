@@ -2,7 +2,7 @@
 
 - Paper: Eva‐Maria S. Bønnelycke (first author) (2024). Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths. American Journal of Physiology-Regulatory, Integrative and Comparative Physiology. https://doi.org/10.1152/ajpregu.00085.2024
 - Association: confirmed (data statement: source data at figshare 10.6084/m9.figshare.23816817.v1 / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.23816817.v1 and doi 10. [...]; N: 6 trained freedivers, dives to 15 m and 42 m / deposit 6 sub-* folders, 12 recordings (one per depth); task: sled-assisted breath-hold dives to 15 m and 42 m / deposit TaskName dive; device: PortaDiver (from Artinis PortaLite mini), 10 Hz, three channels at 30/35/40 mm / deposit 10 Hz, 3 sources, 1 detector, 3 pairs; vendor Artinis PortaLite; authors: Bønnelycke E-MS, Giacon TA, Bosco G, Kainerstorfer JM, Paganini M, Ruesch A, Wu J, McKnight JC / deposit same eight authors).
-- Match made by the facts lane against commit ff8ec18c75282d530103c879621ed828b5212787; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit ff8ec18c7528 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
