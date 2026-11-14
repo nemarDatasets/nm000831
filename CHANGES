@@ -1,3 +1,8 @@
+1.0.9
+  - Name changed to "fNIRS cerebral haemodynamics during sled-assisted breath-hold dives in trained freedivers (Bønnelycke et al. 2024)" (was "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.8
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
