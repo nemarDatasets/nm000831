@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS cerebral haemodynamics during sled-assisted breath-hold dives in trained freedivers (Bønnelycke et al. 2024)",
-  "description": "This dataset contains continuous-wave near-infrared spectroscopy (fNIRS) recordings of cerebral haemodynamics from trained freedivers performing sled-assisted breath-hold dives to two depths (15 m and 42 m). Recordings were made with a waterproofed, spatially resolved PortaDiver CW-NIRS device at three source-detector separations, and each file covers a window from 45 s before to 45 s after a dive. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release accompanying a paper on cerebral and systemic physiological changes during deep breath-hold diving.",
-  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS system developed from the Artinis PortaLite mini. It has three transmitters at 30, 35 and 40 mm from a single receiver, with two wavelengths each (about 758-761 nm and 841-842 nm). Event markers noted the start of the dive, the bottom of the dive and the end of the dive. Source tables were converted to SNIRF without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings of cerebral haemodynamics from trained freedivers performing sled-assisted breath-hold dives to two depths (15 m and 42 m). Data were acquired with the waterproofed PortaDiver system, a three-channel CW-NIRS device with source-detector separations probing three tissue depths, at 10 Hz. The release comprises 12 dive-trial windows from 6 subjects, each spanning 45 s before to 45 s after the dive, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS device developed from the Artinis PortaLite mini. It has three transmitters and one receiver, with measured wavelengths of about 758-761 nm and 841-842 nm. Each trial was recorded per subject and dive depth (15 m or 42 m), with markers for start of dive, bottom of dive and end of dive.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,9 +42,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "freediving"
     },
     {
@@ -52,6 +49,9 @@
     },
     {
       "term": "cerebral haemodynamics"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Diving",
@@ -126,5 +126,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "fde7769f8aa470305b19941a86bc52a1409e5b5f5b036c9035607c07979b4d24"
+  "source_hash": "b34a9efdf679b294ea3c2322f98111779294a7095a950ca8d8a5fc07abfd42f5"
 }
