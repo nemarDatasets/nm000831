@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS cerebral haemodynamics during sled-assisted breath-hold dives in trained freedivers (Bønnelycke et al. 2024)",
-  "description": "Continuous-wave fNIRS recordings of cerebral haemodynamics from trained freedivers performing sled-assisted breath-hold dives to two depths (15 m and 42 m). Data were collected with the waterproofed PortaDiver CW-NIRS system, which has three source-detector separations and two wavelengths. The release contains 12 dive trial windows from 6 subjects, each spanning 45 s before to 45 s after the dive, with event markers for dive start, bottom and end. Data are converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS device developed from the Artinis PortaLite mini. It uses three transmitters (30, 35 and 40 mm separation) at two wavelengths and one receiver. Each subject completed sled-assisted dives to 15 m and 42 m, with event markers for 'Start dive', 'Bottom of dive' and 'End dive'.",
+  "description": "Continuous-wave near-infrared spectroscopy (fNIRS) recordings of cerebral haemodynamics from six trained freedivers during sled-assisted breath-hold dives to two depths (15 m and 42 m). Each recording is a trial window from 45 s before to 45 s after the dive, acquired at 10 Hz with a waterproofed PortaDiver system. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release and accompany a paper on cerebral haemodynamic and systemic physiological changes during deep dives.",
+  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS device developed from the Artinis PortaLite mini. It has three transmitters at 30, 35 and 40 mm from one receiver, with two wavelengths per transmitter (about 758-761 nm and 841-842 nm). Event markers label the start of the dive, the bottom of the dive and the end of the dive. Source xlsx tables were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,15 +51,12 @@
       "term": "cerebral haemodynamics"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Near-Infrared Spectroscopy"
     },
     {
       "term": "Diving",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -124,5 +121,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "b56ea5de7b246e4baf98a84eede9cc5127fe363692c0dc24941149c7ff215f9f"
+  "source_hash": "61856a56b1cc1b5ab887bfc7e27f7aeb7a0e2cc22f472fce5bb1ba865bf5e035"
 }
