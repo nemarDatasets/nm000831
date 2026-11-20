@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS cerebral haemodynamics during sled-assisted breath-hold dives in trained freedivers (Bønnelycke et al. 2024)",
-  "description": "Continuous-wave near-infrared spectroscopy (fNIRS) recordings of cerebral haemodynamics from six trained freedivers during sled-assisted breath-hold dives to two depths (15 m and 42 m). Each recording is a trial window from 45 s before to 45 s after the dive, acquired at 10 Hz with a waterproofed PortaDiver system. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release and accompany a paper on cerebral haemodynamic and systemic physiological changes during deep dives.",
-  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS device developed from the Artinis PortaLite mini. It has three transmitters at 30, 35 and 40 mm from one receiver, with two wavelengths per transmitter (about 758-761 nm and 841-842 nm). Event markers label the start of the dive, the bottom of the dive and the end of the dive. Source xlsx tables were converted to SNIRF without filtering or resampling.",
+  "title": "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
+  "description": "Continuous-wave near-infrared spectroscopy (fNIRS) recordings of cerebral haemodynamics in trained freedivers performing sled-assisted breath-hold dives to two depths (15 m and 42 m). The release contains raw light-intensity signals from a waterproofed PortaDiver CW-NIRS device, recorded at 10 Hz in 12 dive-trial windows from 6 subjects. Each window runs from 45 s before to 45 s after the dive. This copy is converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Recordings were made with the PortaDiver, a waterproofed CW-NIRS system developed from the Artinis PortaLite mini. It has three transmitters and one receiver, with source-detector distances of 30, 35 and 40 mm and two wavelengths per transmitter. Raw light intensity was sampled at 10 Hz during each dive trial, with event markers for the start, bottom and end of the dive.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,16 +42,16 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "freediving"
     },
     {
       "term": "breath-hold diving"
     },
     {
-      "term": "cerebral haemodynamics"
-    },
-    {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "cerebral hemodynamics"
     },
     {
       "term": "Diving",
@@ -119,7 +119,8 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".xlsx"
+    ".xlsx",
+    ".yml"
   ],
-  "source_hash": "61856a56b1cc1b5ab887bfc7e27f7aeb7a0e2cc22f472fce5bb1ba865bf5e035"
+  "source_hash": "3bf5fbd74856fd9f322967266bbbd81300796c34a4a8c15f5703708542f9400e"
 }
