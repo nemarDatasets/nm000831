@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
-  "description": "This dataset contains continuous-wave near-infrared spectroscopy (fNIRS) recordings of cerebral haemodynamics from trained freedivers performing sled-assisted breath-hold dives to two depths (15 m and 42 m). Recordings were made with the waterproofed PortaDiver CW-NIRS system, and each file covers a trial window from 45 s before to 45 s after the dive. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release and covers 6 subjects and 12 recordings.",
-  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS device developed from the Artinis PortaLite mini. It has three transmitters at two wavelengths each and one receiver, giving optical penetration depths of 30, 35 and 40 mm. Dive events (start, bottom, end) were marked in each recording. The original xlsx tables were converted to SNIRF without filtering or resampling.",
+  "title": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\"",
+  "description": "This dataset contains continuous-wave near-infrared spectroscopy (fNIRS) recordings of cerebral haemodynamics from trained freedivers performing sled-assisted breath-hold dives to two depths (15 m and 42 m). Recordings were made with a waterproofed, dual-length PortaDiver CW-NIRS device, and each file is a trial window around the dive (45 s before to 45 s after). The data comprise 12 recordings from 6 subjects, converted to BIDS-NIRS (SNIRF), alongside arterial blood gas data in the original release.",
+  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS system developed from the Artinis PortaLite mini. It has three transmitters at 30, 35 and 40 mm separation, each with two wavelengths (about 758-761 nm and 841-842 nm), and one receiver. Dive events (start, bottom, end) were marked in each recording.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,10 +51,12 @@
       "term": "breath-hold diving"
     },
     {
-      "term": "cerebral hemodynamics"
+      "term": "cerebral haemodynamics"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Diving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
     }
   ],
   "related_identifiers": [
@@ -85,18 +87,16 @@
       "award_number": "N00014-21-1-2303"
     },
     {
-      "funder_name": "Office of Naval Research",
-      "award_number": "N00014-20-1-2579"
-    },
-    {
       "funder_name": "National Institutes of Health",
-      "award_number": "R43-EB030625",
-      "award_title": "NIH/NIBIB SBIR"
+      "award_number": "R43-EB030625"
     },
     {
       "funder_name": "National Science Foundation",
-      "award_number": "2025901",
-      "award_title": "NSF SBIR"
+      "award_number": "2025901"
+    },
+    {
+      "funder_name": "Office of Naval Research",
+      "award_number": "N00014-20-1-2579"
     }
   ],
   "resource_type_general": "Dataset",
@@ -105,7 +105,7 @@
     "nirs"
   ],
   "sizes": [
-    "6.12 MB (44 files)"
+    "7.73 MB (56 files)"
   ],
   "formats": [
     ".json",
@@ -120,5 +120,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "aa50f57b3cbe72e70b078a221aadb7c5368734d48a83011e84394d9a1433e0f7"
+  "source_hash": "c1e9b6a5900a2fa67197082fd57053cd2cbaf749733dc9a5d806b08fdf3ab7ed"
 }
