@@ -1,5 +1,5 @@
 {
-  "Name": "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
+  "Name": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\"",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -33,7 +33,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1152/ajpregu.00085.2024).",
-  "DatasetVersion": "1.0.4",
+  "DatasetVersion": "1.0.15",
   "EthicsApprovals": [
     "was approved by the Human Ethical Committee of the Department of Biomedical Science at the University of Padova (No. HEC-DSB/03-18)",
     "University of Padova (No. HEC-DSB/03-18)"
@@ -44,5 +44,5 @@
     "National Science Foundation, NSF SBIR 2025901",
     "DOD | USN | Office of Naval Research, N00014-20-1-2579"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }
