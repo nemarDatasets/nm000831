@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\"",
-  "description": "This dataset contains continuous-wave near-infrared spectroscopy (fNIRS) recordings of cerebral haemodynamics from trained freedivers performing sled-assisted breath-hold dives to two depths (15 m and 42 m). Recordings were made with a waterproofed, dual-length PortaDiver CW-NIRS device, and each file is a trial window around the dive (45 s before to 45 s after). The data comprise 12 recordings from 6 subjects, converted to BIDS-NIRS (SNIRF), alongside arterial blood gas data in the original release.",
-  "methods_description": "Raw light intensity was recorded at 10 Hz with the PortaDiver, a waterproofed CW-NIRS system developed from the Artinis PortaLite mini. It has three transmitters at 30, 35 and 40 mm separation, each with two wavelengths (about 758-761 nm and 841-842 nm), and one receiver. Dive events (start, bottom, end) were marked in each recording.",
+  "title": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers c",
+  "description": "This dataset contains continuous-wave near-infrared spectroscopy (fNIRS) recordings of cerebral haemodynamics from six trained freedivers during sled-assisted breath-hold dives to 15 m and 42 m. Recordings were made with a waterproofed, dual-length PortaDiver NIRS device sampled at 10 Hz, and the original release also includes arterial blood gas data. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "Cerebral haemodynamics were measured with the PortaDiver, a waterproofed CW-NIRS device developed from the Artinis PortaLite mini. It has three transmitters and one receiver, with source-detector distances of 30, 35 and 40 mm and two wavelengths per optode (about 758-761 nm and 841-842 nm). Light intensity was sampled at 10 Hz, and dive events (start, bottom, end) were marked in the recordings.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,7 +51,7 @@
       "term": "breath-hold diving"
     },
     {
-      "term": "cerebral haemodynamics"
+      "term": "cerebral hemodynamics"
     },
     {
       "term": "Diving",
@@ -88,11 +88,13 @@
     },
     {
       "funder_name": "National Institutes of Health",
-      "award_number": "R43-EB030625"
+      "award_number": "R43-EB030625",
+      "award_title": "NIH/NIBIB SBIR"
     },
     {
       "funder_name": "National Science Foundation",
-      "award_number": "2025901"
+      "award_number": "2025901",
+      "award_title": "NSF SBIR"
     },
     {
       "funder_name": "Office of Naval Research",
@@ -110,8 +112,6 @@
   "formats": [
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -120,5 +120,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "c1e9b6a5900a2fa67197082fd57053cd2cbaf749733dc9a5d806b08fdf3ab7ed"
+  "source_hash": "892e91e1aa88dea0ea4c02721a52eb5795ba04cac835dfb86002e63c1a1f79a4"
 }
