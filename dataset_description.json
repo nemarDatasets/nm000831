@@ -1,5 +1,5 @@
 {
-  "Name": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\"",
+  "Name": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers c",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -28,12 +28,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.23816817.v1",
+      "DOI": "10.6084/m9.figshare.23816817.v1",
       "URL": "https://figshare.com/articles/dataset/B_nnelycke_E-M_S_Giacon_T_A_Bosco_G_Kainerstorfer_J_M_Paganini_M_Ruesch_A_Wu_J_McKnight_J_C_Cerebral_haemodynamic_and_systemic_physiological_changes_in_trained_freedivers_completing_sled-assisted_dives_to_two_different_depths_/23816817"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1152/ajpregu.00085.2024).",
-  "DatasetVersion": "1.0.15",
+  "DatasetVersion": "1.0.16",
   "EthicsApprovals": [
     "was approved by the Human Ethical Committee of the Department of Biomedical Science at the University of Padova (No. HEC-DSB/03-18)",
     "University of Padova (No. HEC-DSB/03-18)"
@@ -44,5 +44,5 @@
     "National Science Foundation, NSF SBIR 2025901",
     "DOD | USN | Office of Naval Research, N00014-20-1-2579"
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }
