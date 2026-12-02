@@ -1,3 +1,8 @@
+1.0.17 2026-12-02
+  - Updated dataset_description.json Name and README title to the scientific title alone while preserving full author citation and CC0-1.0 Figshare DOI 10.6084/m9.figshare.23816817.v1.
+  - Omitted 18 redundant .xlsx spreadsheets from sourcedata/figshare_23816817/ and updated sourcedata/README and EXCLUDED.tsv.
+  - Removed stale no-licence and private-copy boilerplate for this open CC0-1.0 release.
+
 1.0.16 2026-12-02
   - Enrichment: Name 'Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. "Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths"' -> author title.
   - Enrichment: SourceDatasets DOI bare.
