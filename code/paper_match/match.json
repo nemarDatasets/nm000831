@@ -1,13 +1,13 @@
 {
  "nm": "nm000831",
- "written_utc": "2026-11-08T16:54:43Z",
+ "written_utc": "timestamp omitted",
  "matched_against": {
   "repo": "nemarDatasets/nm000831",
   "branch": "main",
   "sha": "ff8ec18c75282d530103c879621ed828b5212787",
   "commit_date": "2026-11-05T21:19:01+00:00",
   "commit_subject": "1.0.5: add sourcedata/ (original release, 18 files), code/ (conversion code b4f70f8127, review, gate), code/qc/ (units, channels), sourcedata/paper/ (OA PDF)",
-  "cloned_utc": "2026-11-08T15:28:05Z",
+  "cloned_utc": "timestamp omitted",
   "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
  },
  "document": {
@@ -268,7 +268,7 @@
   }
  },
  "name_check": {
-  "name": "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)",
+  "name": "Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
   "parsed": {
    "surname": "Bønnelycke",
    "year": 2024

@@ -4,10 +4,10 @@
 
 - Source: figshare figshare:23816817, DOI https://doi.org/10.6084/m9.figshare.23816817.v1, URL https://figshare.com/articles/dataset/B_nnelycke_E-M_S_Giacon_T_A_Bosco_G_Kainerstorfer_J_M_Paganini_M_Ruesch_A_Wu_J_McKnight_J_C_Cerebral_haemodynamic_and_systemic_physiological_changes_in_trained_freedivers_completing_sled-assisted_dives_to_two_different_depths_/23816817
 - Title (repository metadata): Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. "Cerebral haemodynamic and systemic physiological changes in trained freedivers c
-- Retrieved: 2026-11-03T23:27:33Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Retrieved: timestamp omitted by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Files: 18 of 18 original files (1,232,278 of 1,232,278 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: figshare_23816817/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 18}.
+- Retained on disk: `README`, `LICENCE-source.txt`, `subject_map.tsv`, `figshare_23816817/MANIFEST.tsv`, `figshare_23816817/EXCLUDED.tsv`, `paper/10.1152_ajpregu.00085.2024.txt`, and `paper/LICENSE.txt`. No source spreadsheet, figure, archive, or PDF binary is retained.
+- `figshare_23816817/MANIFEST.tsv` records the upstream spreadsheet inventory and checksums; it is provenance, not a claim that those spreadsheet paths exist in this repository.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 20 files) are not part of the release and are not included.
 
 ## Privacy screen of the original files
@@ -19,8 +19,8 @@ Every original file was screened (archives and office files member by member, HD
 
 ## paper/
 
-- 10.1152_ajpregu.00085.2024.pdf: Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths (https://doi.org/10.1152/ajpregu.00085.2024), submittedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
+- `10.1152_ajpregu.00085.2024.txt`: plain-text transcription of the open associated paper. The source PDF is not retained; its licence and provenance are summarized in `paper/LICENSE.txt`.
 
 ## Omitted source files (2026-12-02)
 
-- Omitted 18 source .xlsx workbooks (NIRS tables already converted to BIDS SNIRF; original workbooks remain at https://doi.org/10.6084/m9.figshare.23816817.v1).
+- Omitted 18 upstream `.xlsx` workbooks (12 NIRS tables already converted to BIDS SNIRF and 6 blood-gas tables). The original workbooks remain at https://doi.org/10.6084/m9.figshare.23816817.v1; they are not local repository files.

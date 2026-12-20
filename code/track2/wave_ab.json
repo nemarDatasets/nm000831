@@ -9,7 +9,7 @@
     "kind": "datacite",
     "role": "dataset",
     "sha256": "c073219e2a834d040fc758f7c12fa269d3f944f297b3df79ed67a9e30e76a4fa",
-    "utc": "2026-11-09T17:30:14Z"
+    "utc": "timestamp omitted"
    },
    {
     "doi": "10.1152/ajpregu.00085.2024",
@@ -17,7 +17,7 @@
     "kind": "crossref",
     "role": "paper",
     "sha256": "231559a2bb95726001eebd2f35c4ef86ae60150d7738b76001addaddb472d429",
-    "utc": "2026-11-09T17:30:14Z"
+    "utc": "timestamp omitted"
    }
   ],
   "n": 4,

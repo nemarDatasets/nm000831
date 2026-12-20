@@ -20,7 +20,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS conversion workflow",
       "Version": "b4f70f8127",
       "CodeURL": "https://github.com/nemarDatasets/nm000831/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -34,7 +34,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original CC0 dataset: B\u00f8nnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\" (https://doi.org/10.6084/m9.figshare.23816817.v1).",
-  "DatasetVersion": "1.0.17",
+  "DatasetVersion": "1.0.18",
   "EthicsApprovals": [
     "was approved by the Human Ethical Committee of the Department of Biomedical Science at the University of Padova (No. HEC-DSB/03-18)",
     "University of Padova (No. HEC-DSB/03-18)"
@@ -45,5 +45,5 @@
     "National Science Foundation, NSF SBIR 2025901",
     "DOD | USN | Office of Naval Research, N00014-20-1-2579"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }

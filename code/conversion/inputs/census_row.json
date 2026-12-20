@@ -94,7 +94,7 @@
  "size_gb": "0",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 18 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/23816817",
+ "local_path": "<PATH_TO_DATA>",
  "mirrors": "10.6084/m9.figshare.23816817 (DataCite related)",
  "flags": "none",
  "notes": "none",

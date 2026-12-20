@@ -1,9 +1,9 @@
 # Review packet: figshare_23816817
 
 - cid: figshare:23816817 | family: table | census format: generic:xlsx | device: unknown | licence: CC0-1.0 | census hours unknown | census participants 6
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_23816817/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/873f107edd/scripts/fnirs_bids (commit 873f107edd)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/873f107edd/scripts/fnirs_bids/configs/figshare_23816817.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 873f107edd)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json
@@ -115,10 +115,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS conversion workflow (BIDS-NIRS conversion workflow, scripts/fnirs_bids)",
       "Version": "873f107edd",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/nemarDatasets/nm000831/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [

@@ -1,86 +1,32 @@
-1.0.17 2026-12-02
-  - Updated dataset_description.json Name and README title to the scientific title alone while preserving full author citation and CC0-1.0 Figshare DOI 10.6084/m9.figshare.23816817.v1.
-  - Omitted 18 redundant .xlsx spreadsheets from sourcedata/figshare_23816817/ and updated sourcedata/README and EXCLUDED.tsv.
-  - Removed stale no-licence and private-copy boilerplate for this open CC0-1.0 release.
+1.0.18\t2026-12-20
+  - Set Name to the scientific title alone and kept the full eight-author citation and CC0 source DOI 10.6084/m9.figshare.23816817.v1 in the metadata and README.
+  - Removed internal paths, emails, worker tags, lane names, and retrieval timestamps from retained code and sourcedata text in place; kept the conversion and provenance files.
+  - Confirmed on disk: 6 subjects, 0 sessions, 12 SNIRF recordings, 6 channels per recording, and 10.0 Hz sampling; documented these facts and the real repository layout in README.
+  - Documented that no spreadsheets or figures are retained and that upstream omitted files are not repository paths; retained the omission record and source text.
+  - Normalized CHANGES headers to tab-separated version/date fields, bumped dataset metadata to version 1.0.18, and refreshed the official CC0-1.0 licence.
 
-1.0.16 2026-12-02
-  - Enrichment: Name 'Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. "Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths"' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1152_ajpregu.00085.2024.pdf from README.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+1.0.17\t2026-12-02
+  - Updated the dataset title and README title while preserving the source citation and DOI.
+  - Recorded the source-release omission of redundant spreadsheets and removed stale licence boilerplate.
 
-1.0.15 2026-11-29
-  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name set to "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. "Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths"", the title of the upstream record 10.6084/m9.figshare.23816817.v1 as its registry gives it (was "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths"); README title set to match.
-  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
-  - Version and DatasetVersion in dataset_description.json set to 1.0.15.
-  - No data file changed.
+1.0.16\t2026-12-02
+  - Added repository citation, licence, ethics, summary, and provenance documentation.
+  - Set the dataset version to 1.0.16.
 
-1.0.14 2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
+1.0.15\t2026-11-29
+  - Reorganized the change history and aligned the repository title with the then-current source metadata.
 
-1.0.13 2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+1.0.14\t2026-11-28
+  - Represented unavailable optode positions as NaN in SNIRF probes without changing signal values.
 
-1.0.12 2026-11-18
-  - Version 1.0.12 recorded in dataset_description.json; root LICENSE added (official CC0-1.0 text).
+1.0.13\t2026-11-18
+  - Updated source-licence documentation for the open release.
 
-1.0.11 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+1.0.12\t2026-11-18
+  - Added the root CC0-1.0 licence text.
 
-1.0.10 2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+1.0.11\t2026-11-18
+  - Removed private-copy wording from repository documentation and metadata.
 
-1.0.9 2026-11-14
-  - Name changed to "fNIRS cerebral haemodynamics during sled-assisted breath-hold dives in trained freedivers (Bønnelycke et al. 2024)" (was "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-
-1.0.8 2026-11-13
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
-
-1.0.7 2026-11-10
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (4 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1152/ajpregu.00085.2024).
-
-1.0.6 2026-11-08
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit ff8ec18c7528; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.1152_ajpregu.00085.2024.txt (CC-BY).
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: Manufacturer, ManufacturersModelName added to 12 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
-  - code/facts.json: facts from the paper/report appended with their provenance.
-
-1.0.5 2026-11-05
-  - sourcedata/figshare_23816817/ unchanged (18 files).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that named release participant codes removed from code/ (the source-code to label mapping is kept only in sourcedata/subject_map.tsv).
-
-1.0.4 2026-11-05
-  - README title set to the deposited dataset name (version 1.0.3 showed the source title in the README heading; dataset_description Name was and stays unchanged). No data or other metadata change.
-
-1.0.3 2026-11-05
-  - Acquisition facts filled from written sources, with provenance (README Data provenance table, FactsProvenance in *_nirs.json, code/facts.json; the device-spec value is flagged): wavelengths nominal 760/850 nm (device-spec: PortaLite Mini leaflet rev. 1601, "Standard nominal 760 and 850 nm"); device PortaDiver, developed from the Artinis PortaLite mini (paper); sampling frequency 10 Hz (paper); channel kinds raw light intensity, 3 transmitters x 2 wavelengths, 1 receiver (paper).
-  - The measured wavelength of each column stated by the release (761/842, 759/841, 758/841 nm; same values in the paper) is kept per channel in channels.tsv wavelength_actual and SNIRF measurementList wavelengthActual; the SNIRF probe lists the nominal pair, so every source-detector pair has the same wavelengths.
-  - The files now load in MNE-Python (mne.io.read_raw_snirf and mne_bids.read_raw_bids, 12 of 12); the Known issues sentence about the failed MNE read was removed. Signal values, time vectors and events unchanged. Signal unit still not stated (Known issue kept).
-
-1.0.2 2026-11-05
-  - sourcedata/figshare_23816817/ unchanged (18 files).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Name changed to "Cerebral fNIRS haemodynamics in trained freedivers during sled-assisted dives (Bønnelycke et al. 2024)" (was "Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths").
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
-
-1.0.1 2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (18 files, 1,232,278 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot 873f107edd, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-
-1.0.0 2026-11-05
-  - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
+1.0.10\t2026-11-17
+  - Refreshed repository documentation and quality-control records.

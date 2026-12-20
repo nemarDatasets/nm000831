@@ -1,7 +1,7 @@
 # Plain text of the paper: Eva‐Maria S. Bønnelycke (first author) (2024). Cerebral hemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths. American Journal of Physiology-Regulatory, Integrative and Comparative Physiology. https://doi.org/10.1152/ajpregu.00085.2024
-# Source of this copy: https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf (submittedVersion), retrieved 2026-11-08T15:29:00Z; source sha256 1f3aa2f32d7138e79bc66fe80bbdcab46a3105eaa6233c4d0b8da125b36d972c.
+# Source of this copy: https://research-repository.st-andrews.ac.uk/bitstream/10023/30878/1/B_nnelycke_2024_AJoPRICP_Cerebral-hemodynamic-systemic-physiological-changes_CC.pdf (submittedVersion), retrieved timestamp omitted; source sha256 1f3aa2f32d7138e79bc66fe80bbdcab46a3105eaa6233c4d0b8da125b36d972c.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the evidence workflow (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 
