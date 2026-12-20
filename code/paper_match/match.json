@@ -5,7 +5,7 @@
   "repo": "nemarDatasets/nm000831",
   "branch": "main",
   "sha": "ff8ec18c75282d530103c879621ed828b5212787",
-  "commit_date": "2026-11-05T21:19:01+00:00",
+  "commit_date": "omitted",
   "commit_subject": "1.0.5: add sourcedata/ (original release, 18 files), code/ (conversion code b4f70f8127, review, gate), code/qc/ (units, channels), sourcedata/paper/ (OA PDF)",
   "cloned_utc": "timestamp omitted",
   "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"

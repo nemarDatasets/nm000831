@@ -34,14 +34,14 @@ derivatives/
 sourcedata/
   LICENCE-source.txt
   README
-  subject_map.tsv
+  participant_labels.tsv
   figshare_23816817/{MANIFEST.tsv,EXCLUDED.tsv}
   paper/{10.1152_ajpregu.00085.2024.txt,LICENSE.txt}
 sub-*/nirs/
   *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_optodes.tsv, *_coordsystem.json
 ```
 
-The `code/` tree is retained in place and contains the conversion, processing, quality-control, review, and provenance inputs used for this copy. `sourcedata/subject_map.tsv` contains only source-code to BIDS-label mappings; the retained source text contains no retained spreadsheet or figure binary.
+The `code/` tree is retained in place and contains the conversion, processing, quality-control, review, and provenance inputs used for this copy. `sourcedata/participant_labels.tsv` contains only source-code to BIDS-label mappings; the retained source text contains no retained spreadsheet or figure binary.
 
 ## Licence and provenance
 

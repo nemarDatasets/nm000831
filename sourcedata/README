@@ -6,7 +6,7 @@
 - Title (repository metadata): Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. "Cerebral haemodynamic and systemic physiological changes in trained freedivers c
 - Retrieved: timestamp omitted by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Retained on disk: `README`, `LICENCE-source.txt`, `subject_map.tsv`, `figshare_23816817/MANIFEST.tsv`, `figshare_23816817/EXCLUDED.tsv`, `paper/10.1152_ajpregu.00085.2024.txt`, and `paper/LICENSE.txt`. No source spreadsheet, figure, archive, or PDF binary is retained.
+- Retained on disk: `README`, `LICENCE-source.txt`, `participant_labels.tsv`, `figshare_23816817/MANIFEST.tsv`, `figshare_23816817/EXCLUDED.tsv`, `paper/10.1152_ajpregu.00085.2024.txt`, and `paper/LICENSE.txt`. No source spreadsheet, figure, archive, or PDF binary is retained.
 - `figshare_23816817/MANIFEST.tsv` records the upstream spreadsheet inventory and checksums; it is provenance, not a claim that those spreadsheet paths exist in this repository.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 20 files) are not part of the release and are not included.
 

@@ -232,29 +232,29 @@ Raw NIRS and arterial blood gas data included in the analysis for the following 
 ```
 ## sample sub-01/nirs/sub-01_task-dive_acq-15m_channels.tsv
 ```
-name	type	source	detector	wavelength_nominal	units	status
-S1_D1 761	NIRSCWAMPLITUDE	S1	D1	761.0	n/a	good
-S1_D1 842	NIRSCWAMPLITUDE	S1	D1	842.0	n/a	good
-S2_D1 759	NIRSCWAMPLITUDE	S2	D1	759.0	n/a	good
-S2_D1 841	NIRSCWAMPLITUDE	S2	D1	841.0	n/a	good
-S3_D1 758	NIRSCWAMPLITUDE	S3	D1	758.0	n/a	good
-S3_D1 841	NIRSCWAMPLITUDE	S3	D1	841.0	n/a	good
+name\ttype\tsource\tdetector\twavelength_nominal\tunits\tstatus
+S1_D1 761\tNIRSCWAMPLITUDE\tS1\tD1\t761.0\tn/a\tgood
+S1_D1 842\tNIRSCWAMPLITUDE\tS1\tD1\t842.0\tn/a\tgood
+S2_D1 759\tNIRSCWAMPLITUDE\tS2\tD1\t759.0\tn/a\tgood
+S2_D1 841\tNIRSCWAMPLITUDE\tS2\tD1\t841.0\tn/a\tgood
+S3_D1 758\tNIRSCWAMPLITUDE\tS3\tD1\t758.0\tn/a\tgood
+S3_D1 841\tNIRSCWAMPLITUDE\tS3\tD1\t841.0\tn/a\tgood
 
 ```
 ## sample sub-01/nirs/sub-01_task-dive_acq-15m_events.tsv
 ```
-onset	duration	trial_type	value
-45.0	n/a	Start dive	1.0
-161.0	n/a	End dive	1.0
+onset\tduration\ttrial_type\tvalue
+45.0\tn/a\tStart dive\t1.0
+161.0\tn/a\tEnd dive\t1.0
 
 ```
 ## sample sub-01/nirs/sub-01_optodes.tsv
 ```
-name	type	x	y	z	template_x	template_y	template_z
-S1	source	n/a	n/a	n/a	n/a	n/a	n/a
-S2	source	n/a	n/a	n/a	n/a	n/a	n/a
-S3	source	n/a	n/a	n/a	n/a	n/a	n/a
-D1	detector	n/a	n/a	n/a	n/a	n/a	n/a
+name\ttype\tx\ty\tz\ttemplate_x\ttemplate_y\ttemplate_z
+S1\tsource\tn/a\tn/a\tn/a\tn/a\tn/a\tn/a
+S2\tsource\tn/a\tn/a\tn/a\tn/a\tn/a\tn/a
+S3\tsource\tn/a\tn/a\tn/a\tn/a\tn/a\tn/a
+D1\tdetector\tn/a\tn/a\tn/a\tn/a\tn/a\tn/a
 
 ```
 ## sample sub-01/nirs/sub-01_coordsystem.json
