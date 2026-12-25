@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
-  "description": "Functional near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. The dataset captures cerebral haemodynamic changes during the dives and is provided in BIDS-NIRS format with SNIRF files, channel information and event markers. It supports study of cerebral and systemic physiological responses to breath-hold diving at different depths.",
-  "methods_description": "Each of the 6 participants completed two sled-assisted breath-hold dives, to 15 m and 42 m. Continuous-wave NIRS amplitude data were recorded with 6 channels at 10 Hz and stored as SNIRF files with event markers for the 'dive' task.",
+  "description": "This dataset contains continuous-wave near-infrared spectroscopy (CW-NIRS) recordings of cerebral haemodynamics from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. Each subject has two recordings, one per depth, stored as SNIRF files with event markers. It is a BIDS-NIRS conversion of the public Figshare release and supports investigation of cerebral and systemic physiological responses to deep breath-hold diving.",
+  "methods_description": "Six trained freedivers each completed sled-assisted breath-hold dives to 15 m and 42 m. Raw CW-NIRS amplitude data were recorded with 6 channels at 10 Hz and stored in SNIRF format with event markers. Optode positions were unavailable in the retained recordings.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,12 +51,17 @@
       "term": "breath-hold diving"
     },
     {
-      "term": "cerebral hemodynamics"
+      "term": "cerebral haemodynamics"
     },
     {
       "term": "Diving",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -120,5 +125,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "47256953a3a61068af5d3680a909678a8478766eda22df0835a7c655af0f4c47"
+  "source_hash": "44ed8858c8fdead03305df0ca288480deca8d7007d463e9dc674cfa4c68023e0"
 }
