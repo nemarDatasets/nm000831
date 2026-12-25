@@ -33,11 +33,9 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original CC0 dataset: B\u00f8nnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\" (https://doi.org/10.6084/m9.figshare.23816817.v1).",
-  "DatasetVersion": "1.0.18",
+  "HowToAcknowledge": "Please cite the original CC0 dataset: Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\" (https://doi.org/10.6084/m9.figshare.23816817.v1).",
   "EthicsApprovals": [
-    "was approved by the Human Ethical Committee of the Department of Biomedical Science at the University of Padova (No. HEC-DSB/03-18)",
-    "University of Padova (No. HEC-DSB/03-18)"
+    "The experimental protocol adhered to the principles of the Declaration of Helsinki and was approved by the Human Ethical Committee of the Department of Biomedical Science at the University of Padova (No. HEC-DSB/03-18)."
   ],
   "Funding": [
     "DOD | USN | Office of Naval Research, N00014-21-1-2303",
@@ -45,5 +43,5 @@
     "National Science Foundation, NSF SBIR 2025901",
     "DOD | USN | Office of Naval Research, N00014-20-1-2579"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }

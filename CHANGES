@@ -1,5 +1,12 @@
+1.0.19	2026-12-25
+  - NEMAR administrators removed sourcedata/ (original source files); README and code/ no longer rely on it.
+  - README: added Source, Ethics and Privacy sections, the event count, and what was and was not converted.
+  - EthicsApprovals now holds the full approval sentence of the paper instead of two fragments.
+  - Removed the non-BIDS DatasetVersion field.
+  - Replaced the placeholder report in derivatives/neuralreport/ with a generated quality-control report.
+  - No recording, channel or event file changed.
+
 1.0.18	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Set Name to the scientific title alone and kept the full eight-author citation and CC0 source DOI 10.6084/m9.figshare.23816817.v1 in the metadata and README.
   - Removed internal paths, emails, worker tags, lane names, and retrieval timestamps from retained code and sourcedata text in place; kept the conversion and provenance files.
   - Confirmed on disk: 6 subjects, 0 sessions, 12 SNIRF recordings, 6 channels per recording, and 10.0 Hz sampling; documented these facts and the real repository layout in README.

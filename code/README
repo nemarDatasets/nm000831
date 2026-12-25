@@ -1,10 +1,11 @@
 # code/ of this NEMAR deposit
 
-- conversion/scripts/: the BIDS-NIRS conversion workflow exactly as it was at commit b4f70f8127 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/figshare_23816817.json when one was used).
+- conversion/scripts/: the BIDS-NIRS conversion workflow as it was at commit b4f70f8127 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/figshare_23816817.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/figshare_23816817/ into a new directory (python + requirements.txt).
+- conversion/run.sh: re-runs the conversion from a local download of the source release (not shipped here) into a new directory (python + requirements.txt).
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
+- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
+- Local machine paths and contact addresses in these files were replaced by neutral placeholders. Text here that mentions sourcedata/ refers to earlier versions of this repository.
