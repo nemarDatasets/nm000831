@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
-  "description": "This dataset contains continuous-wave near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. It captures cerebral haemodynamic changes during the dives, with event markers for dive start, bottom and end. The data are a BIDS-NIRS (SNIRF) conversion of the public Figshare release.",
-  "methods_description": "Twelve SNIRF recordings (two per participant, one at each depth) were acquired with 6-channel CW-NIRS at a 10 Hz sampling rate during sled-assisted breath-hold dives. Events mark dive start, bottom and end. Arterial blood-gas data from the source release were not converted.",
+  "description": "Continuous-wave near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. Data were acquired with a waterproofed PortaDiver system and comprise raw amplitude data and event markers for dive start, bottom and end. The dataset supports study of cerebral haemodynamic and systemic physiological responses to depth during freediving.",
+  "methods_description": "Recordings were acquired with PortaDiver, a waterproofed CW-NIRS device developed from the Artinis PortaLite mini, with three transmitters and one receiver (6 channels, 10 Hz sampling). Each of the six participants completed one dive at 15 m and one at 42 m. Data were converted from the public Figshare release to BIDS-NIRS (SNIRF format).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,10 +51,10 @@
       "term": "breath-hold diving"
     },
     {
-      "term": "cerebral hemodynamics"
+      "term": "cerebral haemodynamics"
     },
     {
-      "term": "SNIRF"
+      "term": "hypoxia"
     }
   ],
   "related_identifiers": [
@@ -118,5 +118,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "747cd4bb0cc5d0db19735bc63569f7976001f4d74c2b2f659b58160474834ef0"
+  "source_hash": "e7630df7ba941efe44a282b395b95406be8a6fc5b4fda26a3ef9541e07ea0e88"
 }
