@@ -9,3 +9,4 @@
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
 - Local machine paths and contact addresses in these files were replaced by neutral placeholders. Text here that mentions sourcedata/ refers to earlier versions of this repository.
+- pipeline/ and parts of conversion/scripts/ are kept as a processing record: local paths were redacted to <PATH_TO_DATA>, so these scripts do not run as they are.
