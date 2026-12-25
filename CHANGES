@@ -3,8 +3,9 @@
   - README: added Source, Ethics and Privacy sections, the event count, and what was and was not converted.
   - EthicsApprovals now holds the full approval sentence of the paper instead of two fragments.
   - Removed the non-BIDS DatasetVersion field.
+  - Moved the device and wavelength provenance notes from the *_nirs.json sidecars to README.
   - Replaced the placeholder report in derivatives/neuralreport/ with a generated quality-control report.
-  - No recording, channel or event file changed.
+  - No SNIRF, channel or event file changed.
 
 1.0.18	2026-12-20
   - Set Name to the scientific title alone and kept the full eight-author citation and CC0 source DOI 10.6084/m9.figshare.23816817.v1 in the metadata and README.

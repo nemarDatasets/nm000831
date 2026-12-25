@@ -14,6 +14,8 @@ Bønnelycke, Eva-Maria; Giacon, Tommaso Antonio; Bosco, Gerardo; Kainerstorfer, 
 - 6 channels per recording; 72 channel rows across all 12 `*_channels.tsv` files.
 - 10.0 Hz sampling rate in all 12 `*_nirs.json` sidecars.
 - Task: `dive`. The recordings retain raw CW-NIRS amplitude data and event markers.
+- Device: PortaDiver, a waterproofed CW-NIRS system developed from the Artinis PortaLite mini, according to the paper. Three transmitters and one receiver.
+- Wavelengths: the release gives 761/842, 759/841 and 758/841 nm for the three transmitters; these are in `wavelength_actual` of `*_channels.tsv`. The SNIRF probe lists the nominal pair 760/850 nm so that MNE-Python can open the files.
 - 31 events across the 12 `*_events.tsv` files, marking dive start, bottom and end.
 - Total duration: 0.63 h.
 

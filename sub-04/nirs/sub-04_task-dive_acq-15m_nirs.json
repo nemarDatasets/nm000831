@@ -6,36 +6,6 @@
   "NIRSDetectorOptodeCount": 1,
   "RecordingDuration": 190.0,
   "RecordingType": "continuous",
-  "FactsProvenance": {
-    "wavelengths": {
-      "Value": [
-        760,
-        850
-      ],
-      "Confidence": "device-spec",
-      "Source": "PortaLite Mini Leaflet rev. 1601 (Artinis Medical Systems), https://neurolite.ch/sites/default/files/Brochure%20PortaLite%20Mini_0.pdf; device named by the paper doi:10.1152/ajpregu.00085.2024 (PMC11687848)",
-      "Quote": "WAVELENGTHS Standard nominal 760 and 850 nm, others possible.",
-      "Note": "Nominal pair of the PortaLite mini, from which the PortaDiver was developed (paper). The release states the measured wavelength of every column (row 2 of each file: 761, 842, 759, 841, 758, 841 nm; the paper gives the same per-optode values); these are kept per channel as channels.tsv wavelength_actual and SNIRF measurementList wavelengthActual. MNE-Python needs every source-detector pair at the same probe wavelengths, so the probe lists the nominal pair; signal values unchanged."
-    },
-    "device": {
-      "Value": "PortaDiver (waterproofed CW-NIRS developed from the Artinis PortaLite mini)",
-      "Confidence": "paper",
-      "Source": "Bonnelycke et al. 2024, Am J Physiol Regul Integr Comp Physiol, doi:10.1152/ajpregu.00085.2024 (PMC11687848), Methods",
-      "Quote": "The waterproofed NIRS device used for the following experimental protocol, called the “PortaDiver,” was developed from an existing CW-NIRS system used in humans (PortaLite mini, Artinis Medical Systems BV, Einsteinweg, The Netherlands)."
-    },
-    "sampling_frequency": {
-      "Value": 10.0,
-      "Confidence": "paper",
-      "Source": "Bonnelycke et al. 2024, doi:10.1152/ajpregu.00085.2024 (PMC11687848)",
-      "Quote": "During the experimental trials, changes in light intensity were measured at a sampling frequency of 10 Hz."
-    },
-    "channel_kinds": {
-      "Value": "raw light intensity (CW amplitude), 3 transmitters x 2 wavelengths, 1 receiver",
-      "Confidence": "paper",
-      "Source": "Bonnelycke et al. 2024 (PMC11687848); release row 2 (per-column wavelengths)",
-      "Quote": "The PortaDiver is a wearable, dual-length, and spatially resolved NIRS system that offers optical penetration to three separate tissue depths: 30 mm (842 nm and 761 nm optode), 35 mm (841 nm and 759 nm optode), and 40 mm (841 nm and 758 nm optode)"
-    }
-  },
   "Manufacturer": "Artinis Medical Systems (marinized PortaDiver)",
   "ManufacturersModelName": "PortaDiver (waterproofed PortaLite mini)",
   "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
