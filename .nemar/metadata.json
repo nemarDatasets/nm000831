@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths",
-  "description": "Continuous-wave near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. Data were acquired with a waterproofed PortaDiver system and comprise raw amplitude data and event markers for dive start, bottom and end. The dataset supports study of cerebral haemodynamic and systemic physiological responses to depth during freediving.",
-  "methods_description": "Recordings were acquired with PortaDiver, a waterproofed CW-NIRS device developed from the Artinis PortaLite mini, with three transmitters and one receiver (6 channels, 10 Hz sampling). Each of the six participants completed one dive at 15 m and one at 42 m. Data were converted from the public Figshare release to BIDS-NIRS (SNIRF format).",
+  "title": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\"",
+  "description": "Continuous-wave near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. Data were acquired with a waterproofed PortaDiver system and are provided in BIDS-NIRS format as SNIRF files with event markers for dive start, bottom and end. The dataset supports investigation of cerebral haemodynamic and systemic physiological responses to depth during freediving.",
+  "methods_description": "Recordings were made with PortaDiver, a waterproofed CW-NIRS device derived from the Artinis PortaLite mini, with three transmitters and one receiver and 6 channels sampled at 10 Hz. Each of the six participants completed two sled-assisted dives, one to 15 m and one to 42 m. Raw CW amplitude data and event markers were converted to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,10 +39,7 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
+      "term": "NIRS"
     },
     {
       "term": "freediving"
@@ -54,7 +51,12 @@
       "term": "cerebral haemodynamics"
     },
     {
-      "term": "hypoxia"
+      "term": "SNIRF"
+    },
+    {
+      "term": "Diving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
     }
   ],
   "related_identifiers": [
@@ -118,5 +120,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e7630df7ba941efe44a282b395b95406be8a6fc5b4fda26a3ef9541e07ea0e88"
+  "source_hash": "8857abdbe9c416b0600259200d8e8af66bbe93842de2c8beb984e2f6f5725db8"
 }
