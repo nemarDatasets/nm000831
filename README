@@ -44,7 +44,7 @@ participants.tsv
 participants.json
 task-dive_events.json
 code/
-  conversion/ inputs/ paper_match/ pipeline/ processing/ qc/ review/ track2/
+  conversion/ inputs/ pipeline/ processing/ qc/ review/ track2/
 derivatives/
   neuralreport/{README.md,dataset_description.json,report.html,summary.json}
 sub-*/nirs/
