@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\"",
-  "description": "Continuous-wave near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. The data capture cerebral haemodynamic changes during the dives and were recorded with a waterproofed PortaDiver system. This is a BIDS-NIRS conversion of the public Figshare release, with SNIRF files and event markers for dive start, bottom and end.",
-  "methods_description": "Recordings were acquired with PortaDiver, a waterproofed CW-NIRS device derived from the Artinis PortaLite mini, with three transmitters and one receiver, sampled at 10 Hz. Each of six participants completed two sled-assisted dives, one to 15 m and one to 42 m. Raw amplitude data and event markers are retained in SNIRF format.",
+  "description": "Continuous-wave near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. The dataset contains raw amplitude data and event markers (dive start, bottom, end) recorded with a waterproofed PortaDiver system, and is converted to BIDS-NIRS from the public Figshare release. It supports study of cerebral haemodynamic responses during deep breath-hold diving.",
+  "methods_description": "Recordings were acquired with PortaDiver, a waterproofed CW-NIRS device derived from the Artinis PortaLite mini, with three transmitters and one receiver (6 channels, 10 Hz sampling). Each of six participants completed sled-assisted dives to 15 m and 42 m. The data are stored as SNIRF files with event markers for dive start, bottom and end.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,7 +54,9 @@
       "term": "cerebral haemodynamics"
     },
     {
-      "term": "SNIRF"
+      "term": "Diving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004242"
     }
   ],
   "related_identifiers": [
@@ -118,5 +120,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b01626f9bc8d197467f4b22a52896e4df6e61e5728bac960f7fcd8fa779ced31"
+  "source_hash": "4f60ee2934b64acc43291814091ddb1059773054572f773a577da03a4275f891"
 }
