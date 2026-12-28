@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bønnelycke, E-M. S., Giacon, T. A., Bosco, G., Kainerstorfer, J. M., Paganini, M., Ruesch, A., Wu, J., McKnight, J. C. \"Cerebral haemodynamic and systemic physiological changes in trained freedivers completing sled-assisted dives to two different depths\"",
-  "description": "Continuous-wave near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. The dataset contains raw amplitude data and event markers (dive start, bottom, end) recorded with a waterproofed PortaDiver system, and is converted to BIDS-NIRS from the public Figshare release. It supports study of cerebral haemodynamic responses during deep breath-hold diving.",
-  "methods_description": "Recordings were acquired with PortaDiver, a waterproofed CW-NIRS device derived from the Artinis PortaLite mini, with three transmitters and one receiver (6 channels, 10 Hz sampling). Each of six participants completed sled-assisted dives to 15 m and 42 m. The data are stored as SNIRF files with event markers for dive start, bottom and end.",
+  "description": "Continuous-wave near-infrared spectroscopy (CW-NIRS) recordings from six trained freedivers performing sled-assisted breath-hold dives to 15 m and 42 m. The dataset captures cerebral haemodynamic changes during dives, with raw amplitude data and event markers for dive start, bottom and end. It is a BIDS-NIRS conversion of the public Figshare release.",
+  "methods_description": "Recordings were acquired at 10 Hz with PortaDiver, a waterproofed CW-NIRS system developed from the Artinis PortaLite mini, using three transmitters and one receiver (about 760 and 850 nm). Each of the six participants completed one dive at each depth, giving 12 SNIRF recordings.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,10 +39,7 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
+      "term": "NIRS"
     },
     {
       "term": "freediving"
@@ -51,7 +48,13 @@
       "term": "breath-hold diving"
     },
     {
-      "term": "cerebral haemodynamics"
+      "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "Diving",
@@ -107,7 +110,7 @@
     "nirs"
   ],
   "sizes": [
-    "7.73 MB (56 files)"
+    "1.61 MB (13 files)"
   ],
   "formats": [
     ".html",
@@ -120,5 +123,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4f60ee2934b64acc43291814091ddb1059773054572f773a577da03a4275f891"
+  "source_hash": "35b98ae023cb616178cbd16eda6108420183c0783f6cb15adf60b3ad7708a51f"
 }
